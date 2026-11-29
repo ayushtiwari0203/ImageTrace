@@ -1,0 +1,52 @@
+{
+  "model": {
+    "model_id": "restoration_srcnn_2x",
+    "model_name": "2x Residual Super-Resolution CNN",
+    "task": "restoration",
+    "architecture": "ResidualSRNet (2x PixelShuffle + Bicubic Residual)",
+    "version": "1.0.0",
+    "dataset_version": "DIV2K_HR_subset_60",
+    "training_config": {
+      "epochs": 20,
+      "batch_size": 8,
+      "hr_patch_size": 128,
+      "patches_per_image": 24,
+      "learning_rate": 0.0002,
+      "seed": 42,
+      "amp": true,
+      "in_channels": 3,
+      "base_channels": 48,
+      "num_residual_blocks": 8,
+      "scale_factor": 2
+    },
+    "checkpoint_path": "models/restoration/residual_sr_2x_v1.0.0.pt",
+    "checkpoint_sha256": "83f8bc66a30ca6c1d3ca089f9308d5146e498cd1207dd7bd257bc44da83808cc",
+    "evaluation_metrics": {
+      "num_images": 9,
+      "bicubic_psnr": 28.5546,
+      "bicubic_ssim": 0.8861,
+      "cnn_psnr": 28.978,
+      "cnn_ssim": 0.8921,
+      "bicubic_lpips": 0.207,
+      "cnn_lpips": 0.1584,
+      "psnr_gain_over_bicubic": 0.4234,
+      "ssim_gain_over_bicubic": 0.006
+    },
+    "trained_at_utc": "2026-11-29T13:26:15.179220+00:00",
+    "status": "ready",
+    "notes": "Trained on DIV2K HR source-split train/val; evaluated on held-out test split."
+  },
+  "test_metrics": {
+    "num_images": 9,
+    "bicubic_psnr": 28.5546,
+    "bicubic_ssim": 0.8861,
+    "cnn_psnr": 28.978,
+    "cnn_ssim": 0.8921,
+    "bicubic_lpips": 0.207,
+    "cnn_lpips": 0.1584,
+    "psnr_gain_over_bicubic": 0.4234,
+    "ssim_gain_over_bicubic": 0.006
+  },
+  "duration_sec": 327.5,
+  "best_val_psnr": 28.9115
+}

@@ -1,0 +1,34 @@
+# Phase 1: Dataset Validation, Degradation Generation, and Source-Group Splitting Config
+
+seed: 42
+
+validation:
+  supported_formats: ["JPEG", "PNG", "WEBP"]
+  max_file_bytes: 20971520        # 20 MiB
+  max_image_pixels: 25000000      # 25 MP decompression-bomb guard
+  min_width: 64
+  min_height: 64
+  max_width: 8192
+  max_height: 8192
+
+normalization:
+  target_color_mode: "RGB"
+  scale_to_unit: true
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+
+degradations:
+  jpeg_qualities: [30, 50, 70, 90]
+  resize_scales: [0.5, 0.75]
+  crop_fractions: [0.75, 0.85]
+  blur_sigmas: [0.8, 1.5, 2.5]
+  noise_sigmas: [5.0, 15.0, 25.0]       # uint8 [0..255] pixel scale
+  reencode_schedules:
+    - [75, 50]
+    - [85, 65, 45]
+
+splits:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  group_by: "source_id"

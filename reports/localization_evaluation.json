@@ -1,0 +1,43 @@
+{
+  "model": {
+    "model_id": "localization_unet",
+    "model_name": "Tampering Localization U-Net",
+    "task": "localization",
+    "architecture": "ResNet18UNet (Pretrained Encoder + U-Net Decoder)",
+    "version": "1.1.0",
+    "dataset_version": "forensic_combined_masks_v1",
+    "training_config": {
+      "epochs": 15,
+      "batch_size": 8,
+      "learning_rate": 0.0003,
+      "seed": 42,
+      "amp": true,
+      "architecture": "resnet18_unet",
+      "in_channels": 3,
+      "out_channels": 1,
+      "base_channels": 32,
+      "input_size": 256
+    },
+    "checkpoint_path": "models/localization/resnet18_unet_v1.1.0.pt",
+    "checkpoint_sha256": "74ead5675dc96acf551e4685dc8fbc94f0fc480966898cf57bb54686f8aa7c5c",
+    "evaluation_metrics": {
+      "num_samples": 139,
+      "iou": 0.1926,
+      "dice": 0.257,
+      "pixel_precision": 0.2594,
+      "pixel_recall": 0.4354
+    },
+    "trained_at_utc": "2026-11-29T16:40:01.470579+00:00",
+    "status": "ready",
+    "notes": "Trained exclusively on samples with verified aligned pixel-level tampering masks."
+  },
+  "test_metrics": {
+    "num_samples": 139,
+    "iou": 0.1926,
+    "dice": 0.257,
+    "pixel_precision": 0.2594,
+    "pixel_recall": 0.4354
+  },
+  "duration_sec": 10325.11,
+  "best_val_dice": 0.2124
+}

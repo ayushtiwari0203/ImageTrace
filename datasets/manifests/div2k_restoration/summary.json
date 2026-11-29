@@ -1,0 +1,31 @@
+{
+  "dataset": "DIV2K_HR_subset",
+  "num_images": 60,
+  "audit": {
+    "dataset_name": "div2k_hr_subset",
+    "audited_at_utc": "2026-11-26T06:58:50.220830+00:00",
+    "total_files_scanned": 60,
+    "valid_count": 60,
+    "rejected_count": 0,
+    "exact_duplicate_groups": [],
+    "near_duplicate_groups": [],
+    "rejected_files": [],
+    "format_breakdown": {
+      "PNG": 60
+    }
+  },
+  "splits": {
+    "train": {
+      "records": 42,
+      "unique_sources": 42
+    },
+    "val": {
+      "records": 9,
+      "unique_sources": 9
+    },
+    "test": {
+      "records": 9,
+      "unique_sources": 9
+    }
+  }
+}

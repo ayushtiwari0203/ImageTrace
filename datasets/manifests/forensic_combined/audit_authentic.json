@@ -1,0 +1,13 @@
+{
+  "dataset_name": "forensic_authentic",
+  "audited_at_utc": "2026-11-29T13:15:43.574621+00:00",
+  "total_files_scanned": 1000,
+  "valid_count": 1000,
+  "rejected_count": 0,
+  "exact_duplicate_groups": [],
+  "near_duplicate_groups": [],
+  "rejected_files": [],
+  "format_breakdown": {
+    "PNG": 1000
+  }
+}

@@ -1,0 +1,26 @@
+# Phase 2 Configuration Stub (Not Yet Implemented — Scheduled for Phase 2)
+# Hardware target: NVIDIA RTX 3050 Laptop GPU (4GB VRAM)
+status: planned_phase_2
+
+task: "2x_super_resolution"
+seed: 42
+
+model:
+  name: "residual_cnn_baseline"
+  in_channels: 3
+  num_residual_blocks: 8
+  base_channels: 48
+  scale_factor: 2
+
+training:
+  patch_size: 224
+  batch_size: 4
+  gradient_accumulation_steps: 2
+  use_amp: true
+  loss: "l1"
+  epochs: 30
+  learning_rate: 1.0e-4
+
+evaluation:
+  metrics: ["psnr", "ssim", "lpips"]
+  baselines: ["bicubic"]

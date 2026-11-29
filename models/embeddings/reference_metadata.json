@@ -1,0 +1,2706 @@
+{
+  "model_version": "openclip_vit_b32_laion2b",
+  "count": 300,
+  "items": [
+    {
+      "ref_id": "ref_00000_div2k_cdb20d7a462744c2",
+      "source_id": "div2k_cdb20d7a462744c2",
+      "relative_path": "datasets/raw/div2k_hr/0001.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "cdb20d7a462744c269d8e197f735c7bc42e7cda367a940a9b7bc27803b1c8619",
+      "dhash64": "0b8281a2e6b64786"
+    },
+    {
+      "ref_id": "ref_00001_div2k_82325cea74c2cd46",
+      "source_id": "div2k_82325cea74c2cd46",
+      "relative_path": "datasets/raw/div2k_hr/0002.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "82325cea74c2cd4681f69a10e36ba15c896d99ec47dc2c687ef07f7497781e09",
+      "dhash64": "40f0f0e7fad0f4f0"
+    },
+    {
+      "ref_id": "ref_00002_div2k_ca9df4e0b258dee3",
+      "source_id": "div2k_ca9df4e0b258dee3",
+      "relative_path": "datasets/raw/div2k_hr/0003.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "ca9df4e0b258dee3ca63182e7204096818356a63e44f7c6eb3a632ca91516eb3",
+      "dhash64": "38327958f4cc8972"
+    },
+    {
+      "ref_id": "ref_00003_div2k_6675cdedc1665477",
+      "source_id": "div2k_6675cdedc1665477",
+      "relative_path": "datasets/raw/div2k_hr/0004.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "6675cdedc1665477fd40ea026080083244aab895012e2571383661c1d5614776",
+      "dhash64": "7afafef8b4e1e8fc"
+    },
+    {
+      "ref_id": "ref_00004_div2k_480d3a479aa5e317",
+      "source_id": "div2k_480d3a479aa5e317",
+      "relative_path": "datasets/raw/div2k_hr/0005.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "480d3a479aa5e317b070a952a75162974622ee7c2518fbf6327432151cbc3fba",
+      "dhash64": "1f9f1e5adf9bda5a"
+    },
+    {
+      "ref_id": "ref_00005_div2k_bb01a167662a12c5",
+      "source_id": "div2k_bb01a167662a12c5",
+      "relative_path": "datasets/raw/div2k_hr/0006.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "bb01a167662a12c570d36f7653798bde06d6ff09f713519dd24309e1e6dffbba",
+      "dhash64": "71c4851f31a5e5ad"
+    },
+    {
+      "ref_id": "ref_00006_div2k_5e9400ebfa394ed8",
+      "source_id": "div2k_5e9400ebfa394ed8",
+      "relative_path": "datasets/raw/div2k_hr/0007.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "5e9400ebfa394ed8966437bf83e12cf56f04c41cadd2a00820b51746c04551cd",
+      "dhash64": "fce4eaf4f0948cb4"
+    },
+    {
+      "ref_id": "ref_00007_div2k_d3ca47ccccac8695",
+      "source_id": "div2k_d3ca47ccccac8695",
+      "relative_path": "datasets/raw/div2k_hr/0008.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "d3ca47ccccac86959e75065205e6fa084c9479adf31901d52c39d7be8ae8377f",
+      "dhash64": "5c5515173e3c295a"
+    },
+    {
+      "ref_id": "ref_00008_div2k_8a508c3fbe3731e9",
+      "source_id": "div2k_8a508c3fbe3731e9",
+      "relative_path": "datasets/raw/div2k_hr/0009.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "8a508c3fbe3731e947e9a7decf629b0accf052f266962389221f1aeb2148bafc",
+      "dhash64": "bf9f8f8fbeb5b5b9"
+    },
+    {
+      "ref_id": "ref_00009_div2k_d916c83a32aeb5a8",
+      "source_id": "div2k_d916c83a32aeb5a8",
+      "relative_path": "datasets/raw/div2k_hr/0010.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "d916c83a32aeb5a812fb20f2b36c3b7395a39fac66d99b2637cf157cf4bf2687",
+      "dhash64": "2a8c4e82a29a369c"
+    },
+    {
+      "ref_id": "ref_00010_div2k_eb4e0dc6828755dc",
+      "source_id": "div2k_eb4e0dc6828755dc",
+      "relative_path": "datasets/raw/div2k_hr/0011.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "eb4e0dc6828755dcd0a8977f7d84d128de00da6415456702442ba187a2d74c11",
+      "dhash64": "5c61833766af8652"
+    },
+    {
+      "ref_id": "ref_00011_div2k_33617d0cda2dfc91",
+      "source_id": "div2k_33617d0cda2dfc91",
+      "relative_path": "datasets/raw/div2k_hr/0012.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "33617d0cda2dfc91890d13462e70c4a57b495db1391a3d1930213aadbd9ad955",
+      "dhash64": "5c5dddcd6b265646"
+    },
+    {
+      "ref_id": "ref_00012_div2k_64158f359000e81c",
+      "source_id": "div2k_64158f359000e81c",
+      "relative_path": "datasets/raw/div2k_hr/0013.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "64158f359000e81c3e19bc8a43632ee40ef9b400768322ff21046f51c59ae2dc",
+      "dhash64": "c0c0c0c0e0e0e0e0"
+    },
+    {
+      "ref_id": "ref_00013_div2k_889f6c91540d4963",
+      "source_id": "div2k_889f6c91540d4963",
+      "relative_path": "datasets/raw/div2k_hr/0014.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "889f6c91540d49632e3d55fadeced0d8afb05d8c352fbf78b86461826eb31cd1",
+      "dhash64": "e0e0de9a9c9caaac"
+    },
+    {
+      "ref_id": "ref_00014_div2k_269800f7a5bf449a",
+      "source_id": "div2k_269800f7a5bf449a",
+      "relative_path": "datasets/raw/div2k_hr/0015.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "269800f7a5bf449ac260560b29bb9997c99b97db205509af6a0245421d5b2d70",
+      "dhash64": "58f8dcdbd6a3f3bb"
+    },
+    {
+      "ref_id": "ref_00015_div2k_d9863e6c6f0ffad8",
+      "source_id": "div2k_d9863e6c6f0ffad8",
+      "relative_path": "datasets/raw/div2k_hr/0016.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "d9863e6c6f0ffad885d0a6085865dd90f272a278e2681f03dc410a488e227cd3",
+      "dhash64": "9980804cc4c49092"
+    },
+    {
+      "ref_id": "ref_00016_div2k_ef5e86d335c807fc",
+      "source_id": "div2k_ef5e86d335c807fc",
+      "relative_path": "datasets/raw/div2k_hr/0017.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "ef5e86d335c807fcaa696bc4616ec052d5df5eda81ca9af3dd5bb550c3c66dd9",
+      "dhash64": "569630e1e4e4e8a4"
+    },
+    {
+      "ref_id": "ref_00017_div2k_ed54c64959e8fc7c",
+      "source_id": "div2k_ed54c64959e8fc7c",
+      "relative_path": "datasets/raw/div2k_hr/0018.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "ed54c64959e8fc7c0db11b2b355909eebc83d5d0786dc6c25fe46edd5e2071cd",
+      "dhash64": "686870787074646a"
+    },
+    {
+      "ref_id": "ref_00018_div2k_ffe28d0e27ae27ba",
+      "source_id": "div2k_ffe28d0e27ae27ba",
+      "relative_path": "datasets/raw/div2k_hr/0019.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "ffe28d0e27ae27ba533c54cafc7ff555066ccfe770d0fee7d2299e0c10be6668",
+      "dhash64": "628a4b034a4c2c68"
+    },
+    {
+      "ref_id": "ref_00019_div2k_dd0eca7b184c42e1",
+      "source_id": "div2k_dd0eca7b184c42e1",
+      "relative_path": "datasets/raw/div2k_hr/0020.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "dd0eca7b184c42e1d4cf92cd252af9a47eb1d099f0637844ed658929f2712b0b",
+      "dhash64": "f1f174b8b0b25a58"
+    },
+    {
+      "ref_id": "ref_00020_div2k_db209727f57f4e27",
+      "source_id": "div2k_db209727f57f4e27",
+      "relative_path": "datasets/raw/div2k_hr/0021.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "db209727f57f4e2704afc97b034323b688b8fc787e64eb347327b4b2a74345fe",
+      "dhash64": "034149490d59cc44"
+    },
+    {
+      "ref_id": "ref_00021_div2k_355073a33f0e281c",
+      "source_id": "div2k_355073a33f0e281c",
+      "relative_path": "datasets/raw/div2k_hr/0022.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "355073a33f0e281cbf1265d2cf275c85445eed6d54fcd4c6a3e18c57d0fbfb75",
+      "dhash64": "3e224e8888c61458"
+    },
+    {
+      "ref_id": "ref_00022_div2k_9b7f64067823e9be",
+      "source_id": "div2k_9b7f64067823e9be",
+      "relative_path": "datasets/raw/div2k_hr/0023.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "9b7f64067823e9bea8aae650e2cbff0d6482b24af111cc8728136e165d43e216",
+      "dhash64": "e56b2d8e8e1a3777"
+    },
+    {
+      "ref_id": "ref_00023_div2k_bbd58cb2a5b1f8c4",
+      "source_id": "div2k_bbd58cb2a5b1f8c4",
+      "relative_path": "datasets/raw/div2k_hr/0024.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "bbd58cb2a5b1f8c4e78a123ddc0bd950b1d433d7f0a0cc75d8c4544b0db48434",
+      "dhash64": "d0a9a59447bf1d2b"
+    },
+    {
+      "ref_id": "ref_00024_div2k_acf348dbd091edbb",
+      "source_id": "div2k_acf348dbd091edbb",
+      "relative_path": "datasets/raw/div2k_hr/0025.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "acf348dbd091edbbc8b485f6b846aefa84ad79e3777403534ae8457973e2e4dc",
+      "dhash64": "88b24eb6a2b6b666"
+    },
+    {
+      "ref_id": "ref_00025_div2k_1187f8104782b6af",
+      "source_id": "div2k_1187f8104782b6af",
+      "relative_path": "datasets/raw/div2k_hr/0026.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "1187f8104782b6afdf3494b010272d76f3f1a4cbadc702172802de1af07e560c",
+      "dhash64": "5251b5ea646a2c80"
+    },
+    {
+      "ref_id": "ref_00026_div2k_a0acf5170e6d8381",
+      "source_id": "div2k_a0acf5170e6d8381",
+      "relative_path": "datasets/raw/div2k_hr/0027.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "a0acf5170e6d83818a5d11fc7a7505e59a2f5808d21c066bcee762ba870602e5",
+      "dhash64": "18381c3eab4ba6b1"
+    },
+    {
+      "ref_id": "ref_00027_div2k_3001a82078238b24",
+      "source_id": "div2k_3001a82078238b24",
+      "relative_path": "datasets/raw/div2k_hr/0028.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "3001a82078238b2436a6ce8be9a5d7b5125d7fd7ce94c4a3c9b4ab1051df6867",
+      "dhash64": "0a034ce3c1c54f4c"
+    },
+    {
+      "ref_id": "ref_00028_div2k_2ea806b9ed81391d",
+      "source_id": "div2k_2ea806b9ed81391d",
+      "relative_path": "datasets/raw/div2k_hr/0029.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "2ea806b9ed81391db424b8936f3b721e7c30a98bc904eb599aec23f53060a39d",
+      "dhash64": "717171d2d2b2a969"
+    },
+    {
+      "ref_id": "ref_00029_div2k_c3f5e4c388e62f35",
+      "source_id": "div2k_c3f5e4c388e62f35",
+      "relative_path": "datasets/raw/div2k_hr/0030.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "c3f5e4c388e62f356db1463e851a576bb2f71d60daa15fad01dfcb46844b2158",
+      "dhash64": "e63331635701b26c"
+    },
+    {
+      "ref_id": "ref_00030_div2k_b85975a37b5573d6",
+      "source_id": "div2k_b85975a37b5573d6",
+      "relative_path": "datasets/raw/div2k_hr/0031.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "b85975a37b5573d62b44f17946758bfae27de0ed2e61c0cffd594af73356a7df",
+      "dhash64": "2e2e3f3a38913fe9"
+    },
+    {
+      "ref_id": "ref_00031_div2k_22eba96aa4473f91",
+      "source_id": "div2k_22eba96aa4473f91",
+      "relative_path": "datasets/raw/div2k_hr/0032.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "22eba96aa4473f913b5680f9dd3c515391c0a244a73f94d877f83450d47856f4",
+      "dhash64": "f8f1e9acd9d7efdd"
+    },
+    {
+      "ref_id": "ref_00032_div2k_b8387c0a631a455b",
+      "source_id": "div2k_b8387c0a631a455b",
+      "relative_path": "datasets/raw/div2k_hr/0033.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "b8387c0a631a455b54a3d30d2e13da4790e2ac1c0dbef8fcb8b126d70cab8e75",
+      "dhash64": "7a5a5a9ad55d74b4"
+    },
+    {
+      "ref_id": "ref_00033_div2k_aa96008e8970e615",
+      "source_id": "div2k_aa96008e8970e615",
+      "relative_path": "datasets/raw/div2k_hr/0034.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "aa96008e8970e61523db10ec07bc68847f39dcb4dc4e263b4f3f35b76bf832ad",
+      "dhash64": "9a54b5bda5eaeaee"
+    },
+    {
+      "ref_id": "ref_00034_div2k_3da333caf87ebffb",
+      "source_id": "div2k_3da333caf87ebffb",
+      "relative_path": "datasets/raw/div2k_hr/0035.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "3da333caf87ebffb5d5fe41796ec9d3b3786017ebd8a6d2c5b901457e3c26065",
+      "dhash64": "f0f098dab18be2e4"
+    },
+    {
+      "ref_id": "ref_00035_div2k_20fcb9d1d5656076",
+      "source_id": "div2k_20fcb9d1d5656076",
+      "relative_path": "datasets/raw/div2k_hr/0036.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "20fcb9d1d5656076152c45069eb9c11b7ff39ffd5f953ad285be34e8ecd36d4d",
+      "dhash64": "0802000103030b09"
+    },
+    {
+      "ref_id": "ref_00036_div2k_cefa928c443f2fe8",
+      "source_id": "div2k_cefa928c443f2fe8",
+      "relative_path": "datasets/raw/div2k_hr/0037.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "cefa928c443f2fe8d40e06be3e2ca5f6b2909fed240fd2b6c13104d560d540b4",
+      "dhash64": "e8e5e4b4f0f6d1d4"
+    },
+    {
+      "ref_id": "ref_00037_div2k_26978f22aced0580",
+      "source_id": "div2k_26978f22aced0580",
+      "relative_path": "datasets/raw/div2k_hr/0038.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "26978f22aced05803848b76e5e973d0505d9fdb63dab0ca4aaf818a280540cb1",
+      "dhash64": "a0986c9769bbab40"
+    },
+    {
+      "ref_id": "ref_00038_div2k_d695177bc34e023d",
+      "source_id": "div2k_d695177bc34e023d",
+      "relative_path": "datasets/raw/div2k_hr/0039.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "d695177bc34e023d93b7fe641d9d6c05a24dc18f61b9340b6dc14b30f1793127",
+      "dhash64": "c0c0e4e6e46666c6"
+    },
+    {
+      "ref_id": "ref_00039_div2k_6ad282af914594b4",
+      "source_id": "div2k_6ad282af914594b4",
+      "relative_path": "datasets/raw/div2k_hr/0040.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "6ad282af914594b465c7a85b7cfb62ff3217965972507ab8c19a182410b94afb",
+      "dhash64": "f8f8f8f0d8d8e8f8"
+    },
+    {
+      "ref_id": "ref_00040_div2k_0d51db383545d05c",
+      "source_id": "div2k_0d51db383545d05c",
+      "relative_path": "datasets/raw/div2k_hr/0041.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "0d51db383545d05c9dc58aa72d4443fe0c1c2d722932b775adc369ab096682ce",
+      "dhash64": "f2f2f0f8b8c8c5c8"
+    },
+    {
+      "ref_id": "ref_00041_div2k_407e771222779770",
+      "source_id": "div2k_407e771222779770",
+      "relative_path": "datasets/raw/div2k_hr/0042.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "407e771222779770767e7da6326861c634a8a4b58a2636aaf0cecc3a27dbc5bc",
+      "dhash64": "b48ce4656b51168b"
+    },
+    {
+      "ref_id": "ref_00042_div2k_b8175c1b3283a344",
+      "source_id": "div2k_b8175c1b3283a344",
+      "relative_path": "datasets/raw/div2k_hr/0043.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "b8175c1b3283a3446dace54a8923a763fa57a9771bff1b139fe9e568f35ae2a2",
+      "dhash64": "e0f0303070f0e4e4"
+    },
+    {
+      "ref_id": "ref_00043_div2k_9bd8c33275a95d23",
+      "source_id": "div2k_9bd8c33275a95d23",
+      "relative_path": "datasets/raw/div2k_hr/0044.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "9bd8c33275a95d23a90b23fb61036ed46b4ef79d5aee58630fccf57bb2e16c92",
+      "dhash64": "e103abe9f1718b1c"
+    },
+    {
+      "ref_id": "ref_00044_div2k_3533963e4d5636e8",
+      "source_id": "div2k_3533963e4d5636e8",
+      "relative_path": "datasets/raw/div2k_hr/0045.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "3533963e4d5636e858cee849e7795c34bb7ece9df01f7e1bda76bd6534d7130e",
+      "dhash64": "ddccacecacb58823"
+    },
+    {
+      "ref_id": "ref_00045_div2k_7d93cfe3b0d3b0f8",
+      "source_id": "div2k_7d93cfe3b0d3b0f8",
+      "relative_path": "datasets/raw/div2k_hr/0046.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "7d93cfe3b0d3b0f8d151cc9628b1a18458ede730e399e995574fcdfa9ff819a2",
+      "dhash64": "5024256203a71376"
+    },
+    {
+      "ref_id": "ref_00046_div2k_09dcd42ba113259c",
+      "source_id": "div2k_09dcd42ba113259c",
+      "relative_path": "datasets/raw/div2k_hr/0047.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "09dcd42ba113259c8c6ff8a32856b0a2ce4ff4a006f00f90324dcce8263cbdcb",
+      "dhash64": "fcfe3a36e4effaf3"
+    },
+    {
+      "ref_id": "ref_00047_div2k_10cec6d9f086aa5d",
+      "source_id": "div2k_10cec6d9f086aa5d",
+      "relative_path": "datasets/raw/div2k_hr/0048.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "10cec6d9f086aa5dba44ac25764bf60a656bc715bde7badb06e60d8f97a95bc8",
+      "dhash64": "e1f0f2e2c0d040e0"
+    },
+    {
+      "ref_id": "ref_00048_div2k_78877e90175ad87c",
+      "source_id": "div2k_78877e90175ad87c",
+      "relative_path": "datasets/raw/div2k_hr/0049.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "78877e90175ad87cad996c302c0158f11c32779772af0b95363258b50f1f4122",
+      "dhash64": "001014160f1f0e5e"
+    },
+    {
+      "ref_id": "ref_00049_div2k_a5c5e4edc3c67e23",
+      "source_id": "div2k_a5c5e4edc3c67e23",
+      "relative_path": "datasets/raw/div2k_hr/0050.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "a5c5e4edc3c67e23077367a1686a3b17b28d15be53a870a714de072aef5357ae",
+      "dhash64": "b8b898cce9f9d8f8"
+    },
+    {
+      "ref_id": "ref_00050_div2k_f25ec1c2b48880a1",
+      "source_id": "div2k_f25ec1c2b48880a1",
+      "relative_path": "datasets/raw/div2k_hr/0051.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "f25ec1c2b48880a1c18d0aea35e58e4c3fca88f232e8d68b53fd3a2f64e1d4ca",
+      "dhash64": "71e0d88c8e968c8c"
+    },
+    {
+      "ref_id": "ref_00051_div2k_c71e0d23c8404a10",
+      "source_id": "div2k_c71e0d23c8404a10",
+      "relative_path": "datasets/raw/div2k_hr/0052.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "c71e0d23c8404a10e802d8ae12596808e5a8fe6d799f7dc991109e7e8967a830",
+      "dhash64": "b0d4a034a2616c4c"
+    },
+    {
+      "ref_id": "ref_00052_div2k_851bd616928f0bdc",
+      "source_id": "div2k_851bd616928f0bdc",
+      "relative_path": "datasets/raw/div2k_hr/0053.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "851bd616928f0bdcb3f0fd12e4e132aaf23d7921e2d72979480e1c1712fe39b3",
+      "dhash64": "472ba2ea716349d2"
+    },
+    {
+      "ref_id": "ref_00053_div2k_895c6a2652e8e26c",
+      "source_id": "div2k_895c6a2652e8e26c",
+      "relative_path": "datasets/raw/div2k_hr/0054.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "895c6a2652e8e26c325464f5664392795116b5b2587a2ddaf4e1fa46d15db862",
+      "dhash64": "f8e8fceada736cf6"
+    },
+    {
+      "ref_id": "ref_00054_div2k_90365ae45ad57b38",
+      "source_id": "div2k_90365ae45ad57b38",
+      "relative_path": "datasets/raw/div2k_hr/0055.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "90365ae45ad57b38aaf7f0307e3a175dafaa34ee067801b6a38e82421cde356a",
+      "dhash64": "c2e4e8e878703030"
+    },
+    {
+      "ref_id": "ref_00055_div2k_71292fe0b5872579",
+      "source_id": "div2k_71292fe0b5872579",
+      "relative_path": "datasets/raw/div2k_hr/0056.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "71292fe0b5872579b6e50c13676792e3099e3e32a3964ba859723acd8c87de87",
+      "dhash64": "10080064672736b6"
+    },
+    {
+      "ref_id": "ref_00056_div2k_02a279fb64807b02",
+      "source_id": "div2k_02a279fb64807b02",
+      "relative_path": "datasets/raw/div2k_hr/0057.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "02a279fb64807b026e820b9b54548aee51e4fa17266d4952a2964f0fcf79dae3",
+      "dhash64": "f1a0b60ea3c9cb89"
+    },
+    {
+      "ref_id": "ref_00057_div2k_2e0395db3b92dcd9",
+      "source_id": "div2k_2e0395db3b92dcd9",
+      "relative_path": "datasets/raw/div2k_hr/0058.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "2e0395db3b92dcd98f6027091769933b828a20266cbc2d76dc6ac7798df3e9d8",
+      "dhash64": "6763c7d6c9c0c9ab"
+    },
+    {
+      "ref_id": "ref_00058_div2k_ac67d1c78e9d7ea4",
+      "source_id": "div2k_ac67d1c78e9d7ea4",
+      "relative_path": "datasets/raw/div2k_hr/0059.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "ac67d1c78e9d7ea46554a19976468a2fb0e7e12f14cd503c9679d842fc3579e9",
+      "dhash64": "f078fcdcfcfcbcbc"
+    },
+    {
+      "ref_id": "ref_00059_div2k_d8e9509d5343f890",
+      "source_id": "div2k_d8e9509d5343f890",
+      "relative_path": "datasets/raw/div2k_hr/0060.png",
+      "source_name": "HF:mAiello00/DIV2K",
+      "license_notes": "DIV2K academic/research use (Agustsson & Timofte, CVPRW 2017)",
+      "sha256": "d8e9509d5343f890a2ab1b6ff91eb880f06378bc89d835b686706df9ae150ce7",
+      "dhash64": "0f2ea2a6ed7696a4"
+    },
+    {
+      "ref_id": "ref_00060_for_94f43074a0145e21",
+      "source_id": "for_94f43074a0145e21",
+      "relative_path": "datasets/raw/forensic_authentic/for_94f43074a0145e21__real_s0_0.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3ad6b06c825072db18764c34d41aa83798e1bc0d2f2b299fc5ba56ea61cd7c82",
+      "dhash64": "80c0f000c0c0c183"
+    },
+    {
+      "ref_id": "ref_00061_for_c0571d4c8fa947ea",
+      "source_id": "for_c0571d4c8fa947ea",
+      "relative_path": "datasets/raw/forensic_authentic/for_c0571d4c8fa947ea__real_s0_1.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c993131d166e1d0191b98d358e976b4ac23c51309cb74151a399ad2a3f971371",
+      "dhash64": "70b8cbf4f2ecdcc0"
+    },
+    {
+      "ref_id": "ref_00062_for_f092f5ab58b137e5",
+      "source_id": "for_f092f5ab58b137e5",
+      "relative_path": "datasets/raw/forensic_authentic/for_f092f5ab58b137e5__real_s0_2.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "eabe1875801b9ec35125489861b93b96a2f892cca425aa4258e48ab7ae29b30f",
+      "dhash64": "b0786aae383af0f0"
+    },
+    {
+      "ref_id": "ref_00063_for_af8024d50e2db437",
+      "source_id": "for_af8024d50e2db437",
+      "relative_path": "datasets/raw/forensic_authentic/for_af8024d50e2db437__real_s0_3.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2f4692fd8cf3d41dec01ab4f6a28aef3482c0cc4fd877632a2d421257034da0c",
+      "dhash64": "1343e3b8f101b0f2"
+    },
+    {
+      "ref_id": "ref_00064_for_ee80b9a5692caea2",
+      "source_id": "for_ee80b9a5692caea2",
+      "relative_path": "datasets/raw/forensic_authentic/for_ee80b9a5692caea2__real_s0_4.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "54c526e74d81ba03f228bfe39c706faa9d9ee6e1ac5ac897fdfbc71dc605c4ce",
+      "dhash64": "5f2f3e38a0b02c1a"
+    },
+    {
+      "ref_id": "ref_00065_for_10af29acd9049983",
+      "source_id": "for_10af29acd9049983",
+      "relative_path": "datasets/raw/forensic_authentic/for_10af29acd9049983__real_s0_5.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8c10aafc0564cc43a2ae9521483db26e867e20518956eea3e2b82c6a2f7de140",
+      "dhash64": "667270ccc8c88c4c"
+    },
+    {
+      "ref_id": "ref_00066_for_83e49e57295d4c1e",
+      "source_id": "for_83e49e57295d4c1e",
+      "relative_path": "datasets/raw/forensic_authentic/for_83e49e57295d4c1e__real_s0_6.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "bc46bd652531db25017aba8780e4e3d9a34759cd0e10ef8bc5617f12c1077fb4",
+      "dhash64": "e8f8f0f4faf0a2b0"
+    },
+    {
+      "ref_id": "ref_00067_for_be2841b39d9b8fe8",
+      "source_id": "for_be2841b39d9b8fe8",
+      "relative_path": "datasets/raw/forensic_authentic/for_be2841b39d9b8fe8__real_s0_7.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "641ecfa553a1c73200ad0a0b99b191dd1c8ffcabfef25d938965ce12b80e02b5",
+      "dhash64": "e6a2b2d8d0f0964e"
+    },
+    {
+      "ref_id": "ref_00068_for_2d1c2fda141dcd8e",
+      "source_id": "for_2d1c2fda141dcd8e",
+      "relative_path": "datasets/raw/forensic_authentic/for_2d1c2fda141dcd8e__real_s0_8.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "5599ad5102899637e919c58f6b6fa54cbf5b424c9b71dac8f0067248dd344f64",
+      "dhash64": "bbfaf6f0f0e0e0f0"
+    },
+    {
+      "ref_id": "ref_00069_for_ff6accf613b91fde",
+      "source_id": "for_ff6accf613b91fde",
+      "relative_path": "datasets/raw/forensic_authentic/for_ff6accf613b91fde__real_s0_9.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c22ddf9915c1c766ca786dd67ae327ce18382492650807b3651bee2c16c65594",
+      "dhash64": "fefffeeecabe283c"
+    },
+    {
+      "ref_id": "ref_00070_for_d1e3f3d7eb4c611b",
+      "source_id": "for_d1e3f3d7eb4c611b",
+      "relative_path": "datasets/raw/forensic_authentic/for_d1e3f3d7eb4c611b__real_s0_10.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f5bc32d655d2453cd51dad9e0c351d71ac97c41b9a4e39955798a67ea04ca21f",
+      "dhash64": "b3d2c6c6ecf9f174"
+    },
+    {
+      "ref_id": "ref_00071_for_a9a5554b07668e72",
+      "source_id": "for_a9a5554b07668e72",
+      "relative_path": "datasets/raw/forensic_authentic/for_a9a5554b07668e72__real_s0_11.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1c996d713522fd177e87e58118d4943723ded26ba0bcabb944491a30f2f877f7",
+      "dhash64": "cc5ab2e4d0c0bca8"
+    },
+    {
+      "ref_id": "ref_00072_for_aa28a32894adce99",
+      "source_id": "for_aa28a32894adce99",
+      "relative_path": "datasets/raw/forensic_authentic/for_aa28a32894adce99__real_s0_12.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "923b9264c7c9da2e8da8e764f34af886696346427ef257c7a9de4165d190b4ca",
+      "dhash64": "ecece6e603030347"
+    },
+    {
+      "ref_id": "ref_00073_for_c1ce4cfd16059d3b",
+      "source_id": "for_c1ce4cfd16059d3b",
+      "relative_path": "datasets/raw/forensic_authentic/for_c1ce4cfd16059d3b__real_s0_13.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "53c9e0e41206c3f7824dc36cdfecefd5e988ea4b1a85c4d0256821f46a581adb",
+      "dhash64": "016393ac2e67660f"
+    },
+    {
+      "ref_id": "ref_00074_for_49ed753fcd3ab797",
+      "source_id": "for_49ed753fcd3ab797",
+      "relative_path": "datasets/raw/forensic_authentic/for_49ed753fcd3ab797__real_s0_14.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3619062adfdee1d529511b538c74c1ee3dc51ef7c2705578cb2748d186433360",
+      "dhash64": "e84d1f3b173e2f94"
+    },
+    {
+      "ref_id": "ref_00075_for_991240430381c2c7",
+      "source_id": "for_991240430381c2c7",
+      "relative_path": "datasets/raw/forensic_authentic/for_991240430381c2c7__real_s0_15.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "93d954ab1615e7c8481c065923625588ee4dc42c90590ebd3c078a8e29775764",
+      "dhash64": "03e2810943355735"
+    },
+    {
+      "ref_id": "ref_00076_for_799ea9c91a921288",
+      "source_id": "for_799ea9c91a921288",
+      "relative_path": "datasets/raw/forensic_authentic/for_799ea9c91a921288__real_s0_16.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "4b48606c3e16c7fdeb97b41c28d8436b50a155570f2461a520ef30926a5234c9",
+      "dhash64": "f7fbc12597c5b756"
+    },
+    {
+      "ref_id": "ref_00077_for_0f432a8786791fae",
+      "source_id": "for_0f432a8786791fae",
+      "relative_path": "datasets/raw/forensic_authentic/for_0f432a8786791fae__real_s0_17.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7b92c5d07352261452d1957fa82e840e47e67f6b0817bd38c6d71e6fada4dab1",
+      "dhash64": "96c4dadacdce5c79"
+    },
+    {
+      "ref_id": "ref_00078_for_0dc4b75626746712",
+      "source_id": "for_0dc4b75626746712",
+      "relative_path": "datasets/raw/forensic_authentic/for_0dc4b75626746712__real_s0_18.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b57c2351181990e7973cfda2dea64d395f72ece3086038ff18bbd5c604e085a1",
+      "dhash64": "e3e3cb2f86d9ebc1"
+    },
+    {
+      "ref_id": "ref_00079_for_9a77e9289936f553",
+      "source_id": "for_9a77e9289936f553",
+      "relative_path": "datasets/raw/forensic_authentic/for_9a77e9289936f553__real_s0_19.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "99106874e7eeb9eb151c9f47128c88019a2dffb98dcb015dc57a7144e07c322f",
+      "dhash64": "8f6f71b8f9f9f8f8"
+    },
+    {
+      "ref_id": "ref_00080_for_fb8003447bbe312d",
+      "source_id": "for_fb8003447bbe312d",
+      "relative_path": "datasets/raw/forensic_authentic/for_fb8003447bbe312d__real_s0_20.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "05ffd78f0842951d237fa7d4abacf61a6e00b1d84e11a2fa9873d921032dc990",
+      "dhash64": "cceccde2c4eca6c7"
+    },
+    {
+      "ref_id": "ref_00081_for_5b16a8faa92f31ff",
+      "source_id": "for_5b16a8faa92f31ff",
+      "relative_path": "datasets/raw/forensic_authentic/for_5b16a8faa92f31ff__real_s0_21.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "97e2f2e676c746447ce065c42e3160d445203e7733caeaf63a54048fe371e92a",
+      "dhash64": "5243b9b93929e2ea"
+    },
+    {
+      "ref_id": "ref_00082_for_cbe26b9b7a0a1108",
+      "source_id": "for_cbe26b9b7a0a1108",
+      "relative_path": "datasets/raw/forensic_authentic/for_cbe26b9b7a0a1108__real_s0_22.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c3e19e9f56e26efd0b23c9a23722d0fb810699551d50c08ebef0cf34b3d651ea",
+      "dhash64": "e05092f296d34b14"
+    },
+    {
+      "ref_id": "ref_00083_for_6ecba581b13534c2",
+      "source_id": "for_6ecba581b13534c2",
+      "relative_path": "datasets/raw/forensic_authentic/for_6ecba581b13534c2__real_s0_23.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "73b52013cb6ff39f10b8f7b2955a7e611b1d950c989fb0ade170209862399cb6",
+      "dhash64": "c5f1d1e23b9bc9ce"
+    },
+    {
+      "ref_id": "ref_00084_for_cd991dd511860329",
+      "source_id": "for_cd991dd511860329",
+      "relative_path": "datasets/raw/forensic_authentic/for_cd991dd511860329__real_s0_24.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7a59877b13a783532614f1ecc1b0be8c42e563577d65e5f6fa0ff8e5650afae2",
+      "dhash64": "6e23031382a3c303"
+    },
+    {
+      "ref_id": "ref_00085_for_560706dc668d07d5",
+      "source_id": "for_560706dc668d07d5",
+      "relative_path": "datasets/raw/forensic_authentic/for_560706dc668d07d5__real_s0_25.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e04022290e1a14effdf7d198786bb300d723dc38f810d01f40e022caaed2517c",
+      "dhash64": "c1c8c8c0c0c8c0c0"
+    },
+    {
+      "ref_id": "ref_00086_for_19b7a895d54935eb",
+      "source_id": "for_19b7a895d54935eb",
+      "relative_path": "datasets/raw/forensic_authentic/for_19b7a895d54935eb__real_s0_26.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3446a4067814d9fd8f2517a015b4edb83a770c5a07db32c449c626163cbd13e7",
+      "dhash64": "b8b9bd9d9c9d1c1c"
+    },
+    {
+      "ref_id": "ref_00087_for_74b0c43138c89037",
+      "source_id": "for_74b0c43138c89037",
+      "relative_path": "datasets/raw/forensic_authentic/for_74b0c43138c89037__real_s0_27.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "da12a2095e439f203e041fedd4bdc6966fa1ae0da0988a7942722bafcbfc5358",
+      "dhash64": "eabcdcdc8839f8f8"
+    },
+    {
+      "ref_id": "ref_00088_for_ea4fc15148e70d3f",
+      "source_id": "for_ea4fc15148e70d3f",
+      "relative_path": "datasets/raw/forensic_authentic/for_ea4fc15148e70d3f__real_s0_28.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ebbe4d3a34dbf6f77faf125c4402e9fca287ef791116901fc4f7d0d7f88f4a8b",
+      "dhash64": "e244e4cc85d0aee8"
+    },
+    {
+      "ref_id": "ref_00089_for_ee92f172d48414cc",
+      "source_id": "for_ee92f172d48414cc",
+      "relative_path": "datasets/raw/forensic_authentic/for_ee92f172d48414cc__real_s0_29.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "45e397aa437e2fd994020fdb4174297b3ebaf3109667196ffbf8e16259e49bbd",
+      "dhash64": "0000000000e0e060"
+    },
+    {
+      "ref_id": "ref_00090_for_12040c7c5da4582a",
+      "source_id": "for_12040c7c5da4582a",
+      "relative_path": "datasets/raw/forensic_authentic/for_12040c7c5da4582a__real_s0_30.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f70c15c6424da10b6240a3be3ef2bc835a7f2dc1552d25d47194a8cf259c5bea",
+      "dhash64": "0b2b0f0705af0b20"
+    },
+    {
+      "ref_id": "ref_00091_for_1e06e33c7552a1c7",
+      "source_id": "for_1e06e33c7552a1c7",
+      "relative_path": "datasets/raw/forensic_authentic/for_1e06e33c7552a1c7__real_s0_31.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0fc9c6fc1ef9bb169193bd17c798117531346b3b70c0f136533fa4098543342a",
+      "dhash64": "f0f0f8fafafce4e4"
+    },
+    {
+      "ref_id": "ref_00092_for_316451db40474eac",
+      "source_id": "for_316451db40474eac",
+      "relative_path": "datasets/raw/forensic_authentic/for_316451db40474eac__real_s0_32.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2fcf5e8fee943d1a851a1a6aeeb35d196e0274de0f6a2466828c4dd246b76e12",
+      "dhash64": "f8eaf4f6d15a696b"
+    },
+    {
+      "ref_id": "ref_00093_for_c7bbe793199cd155",
+      "source_id": "for_c7bbe793199cd155",
+      "relative_path": "datasets/raw/forensic_authentic/for_c7bbe793199cd155__real_s0_33.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1178dca4d70c2f97914a1e5c152933305f33d8c67ecfcc5ac6a5e604acabf919",
+      "dhash64": "41d6b630e8b0f070"
+    },
+    {
+      "ref_id": "ref_00094_for_9c1381771a9a8ba2",
+      "source_id": "for_9c1381771a9a8ba2",
+      "relative_path": "datasets/raw/forensic_authentic/for_9c1381771a9a8ba2__real_s0_34.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "16afe0c86c8c2f0f9a7880c440dbaee5d6a903fb0d581288b8443da3cddd21f2",
+      "dhash64": "5058183919c8f0f8"
+    },
+    {
+      "ref_id": "ref_00095_for_38caf5f6e2319734",
+      "source_id": "for_38caf5f6e2319734",
+      "relative_path": "datasets/raw/forensic_authentic/for_38caf5f6e2319734__real_s0_35.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "38035a834fbbb6ebbd885703e9d01c7c235cd395e1a562e692b19046b978eb97",
+      "dhash64": "ce8f8f5fde4c688a"
+    },
+    {
+      "ref_id": "ref_00096_for_f0b4345c1bf5b121",
+      "source_id": "for_f0b4345c1bf5b121",
+      "relative_path": "datasets/raw/forensic_authentic/for_f0b4345c1bf5b121__real_s0_36.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f3a874daed1100f50361ac2c8538efa33b6f7790cc10cfa2935f2f7d78f1540f",
+      "dhash64": "0c584ccccae262f2"
+    },
+    {
+      "ref_id": "ref_00097_for_781e609698bb5e28",
+      "source_id": "for_781e609698bb5e28",
+      "relative_path": "datasets/raw/forensic_authentic/for_781e609698bb5e28__real_s0_37.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "bf7681642964d9b900e3d806d93ee901e7a8612dfeaa3d51c08c8e128e3805eb",
+      "dhash64": "d1f7e7f8f8533fcf"
+    },
+    {
+      "ref_id": "ref_00098_for_57e54335fdc35763",
+      "source_id": "for_57e54335fdc35763",
+      "relative_path": "datasets/raw/forensic_authentic/for_57e54335fdc35763__real_s0_38.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a1ee30360f59077a76e924043ff7beb02e46753edcf47dd53fabfb294c1f4c3c",
+      "dhash64": "6ae2685070806444"
+    },
+    {
+      "ref_id": "ref_00099_for_a636d36ad6e3541e",
+      "source_id": "for_a636d36ad6e3541e",
+      "relative_path": "datasets/raw/forensic_authentic/for_a636d36ad6e3541e__real_s0_39.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "fe2edac5538c149975db7cf0d0102844d7825653570f79c3a59b611fe3a87ff5",
+      "dhash64": "12301c213185c1c1"
+    },
+    {
+      "ref_id": "ref_00100_for_61c6b0f84adbaa70",
+      "source_id": "for_61c6b0f84adbaa70",
+      "relative_path": "datasets/raw/forensic_authentic/for_61c6b0f84adbaa70__real_s0_40.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "28305c1e72eb9dcc89fbd1bbbe4c84214007ba261e31d38c025f6c326a19866c",
+      "dhash64": "840ca32d2870c048"
+    },
+    {
+      "ref_id": "ref_00101_for_78ada1f3bbfa7dee",
+      "source_id": "for_78ada1f3bbfa7dee",
+      "relative_path": "datasets/raw/forensic_authentic/for_78ada1f3bbfa7dee__real_s0_41.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a3dea788e09737c8ea5453aa4da7913d097b82e69f1a2b3209b54dfc06cc94e2",
+      "dhash64": "f84640c0a17569dc"
+    },
+    {
+      "ref_id": "ref_00102_for_f7e810fc331b9f04",
+      "source_id": "for_f7e810fc331b9f04",
+      "relative_path": "datasets/raw/forensic_authentic/for_f7e810fc331b9f04__real_s0_42.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "78afea76ff7eb5b32e02872d44d2ba02767d4ff3e8e85dc3b173e415e51c20d8",
+      "dhash64": "3071f173e3f0f0c8"
+    },
+    {
+      "ref_id": "ref_00103_for_bf0df06af8325b70",
+      "source_id": "for_bf0df06af8325b70",
+      "relative_path": "datasets/raw/forensic_authentic/for_bf0df06af8325b70__real_s0_43.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "54e3fbfd9387e0c30dc12414bd40d56341fe546f8f35035f412ad092b515b01d",
+      "dhash64": "8c1c0c0715537d5a"
+    },
+    {
+      "ref_id": "ref_00104_for_1b5dd582c6d6d35e",
+      "source_id": "for_1b5dd582c6d6d35e",
+      "relative_path": "datasets/raw/forensic_authentic/for_1b5dd582c6d6d35e__real_s0_44.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "82de8b629d675b46ba2020cd434f9b00ad5b8a85672056e2ab23ca06ea4d3806",
+      "dhash64": "c386428644240484"
+    },
+    {
+      "ref_id": "ref_00105_for_2ac400aba85373c9",
+      "source_id": "for_2ac400aba85373c9",
+      "relative_path": "datasets/raw/forensic_authentic/for_2ac400aba85373c9__real_s0_45.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a163f266ac162159aea3b47e6f3509c5e33890ccae893e27b434a7929ccbe2d0",
+      "dhash64": "feff7f5f87e363eb"
+    },
+    {
+      "ref_id": "ref_00106_for_6fd871fb9cb581ea",
+      "source_id": "for_6fd871fb9cb581ea",
+      "relative_path": "datasets/raw/forensic_authentic/for_6fd871fb9cb581ea__real_s0_46.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "47526e0eaee61c7caf4660f2d1ab411f9e955d3a76ac919bb7852b10220ca8f4",
+      "dhash64": "eecefedd3fbebe9c"
+    },
+    {
+      "ref_id": "ref_00107_for_4bcfbc4598af0356",
+      "source_id": "for_4bcfbc4598af0356",
+      "relative_path": "datasets/raw/forensic_authentic/for_4bcfbc4598af0356__real_s0_47.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f90284a178ec5df32c2de4ebd5d4e7f30e75b226869ed3ab001997707b2f27af",
+      "dhash64": "f7fbffffa90c9486"
+    },
+    {
+      "ref_id": "ref_00108_for_658a0058497a29b8",
+      "source_id": "for_658a0058497a29b8",
+      "relative_path": "datasets/raw/forensic_authentic/for_658a0058497a29b8__real_s0_48.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8fd0f3f23c9a90e5888ce1f6ffda244dc38689e287187ba7cb39707159f26147",
+      "dhash64": "0c0cb4c0a0e8a4b6"
+    },
+    {
+      "ref_id": "ref_00109_for_9f6dd4db5198cf54",
+      "source_id": "for_9f6dd4db5198cf54",
+      "relative_path": "datasets/raw/forensic_authentic/for_9f6dd4db5198cf54__real_s0_49.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "4d0f0f47a906467ec1aa1463ec44b05ce574e7b2b4bbd37089c595f1615b868e",
+      "dhash64": "bbbad7ae3b3f1f3f"
+    },
+    {
+      "ref_id": "ref_00110_for_4965feb9c05caab7",
+      "source_id": "for_4965feb9c05caab7",
+      "relative_path": "datasets/raw/forensic_authentic/for_4965feb9c05caab7__real_s0_50.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0357eb610479d9122cbbcca710661a7930e003cd57c796e4c649132a6559588d",
+      "dhash64": "004059e6e2a6e4e6"
+    },
+    {
+      "ref_id": "ref_00111_for_31f6274d94b0aa2f",
+      "source_id": "for_31f6274d94b0aa2f",
+      "relative_path": "datasets/raw/forensic_authentic/for_31f6274d94b0aa2f__real_s0_51.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b16a9599e8c1d2a7a194ff016f09fd186051ca37d558e62ca0a8c1b2ae15aec8",
+      "dhash64": "cac89e9d918798c4"
+    },
+    {
+      "ref_id": "ref_00112_for_d86a2675ba0f0c48",
+      "source_id": "for_d86a2675ba0f0c48",
+      "relative_path": "datasets/raw/forensic_authentic/for_d86a2675ba0f0c48__real_s0_52.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d02902c38024f4e30075608e53843697634ab94c2c5fd6e07898a276b8fb885f",
+      "dhash64": "f8f0e0c081e0e0e0"
+    },
+    {
+      "ref_id": "ref_00113_for_ee6d36e738f3d1b7",
+      "source_id": "for_ee6d36e738f3d1b7",
+      "relative_path": "datasets/raw/forensic_authentic/for_ee6d36e738f3d1b7__real_s0_53.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2e3db1b1c73d7b48e02d807b7103ed1c2ec12f24876b137bccbe5dad24f3ed47",
+      "dhash64": "f1b2a2e862e4f8f8"
+    },
+    {
+      "ref_id": "ref_00114_for_1dd8fb07645ef154",
+      "source_id": "for_1dd8fb07645ef154",
+      "relative_path": "datasets/raw/forensic_authentic/for_1dd8fb07645ef154__real_s0_54.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "baf3213a535cce3f4847ee5524d8190364f706876487654e70dcdadfd372659b",
+      "dhash64": "aca494ba9b0e0e6c"
+    },
+    {
+      "ref_id": "ref_00115_for_765b1d719771c595",
+      "source_id": "for_765b1d719771c595",
+      "relative_path": "datasets/raw/forensic_authentic/for_765b1d719771c595__real_s0_55.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e201bfa672ab9cb53db62ec57f7d2f5a564276a830900a93d8e9d0dbe68ce975",
+      "dhash64": "f8ccc4ce96c2e2f0"
+    },
+    {
+      "ref_id": "ref_00116_for_f2cf36807e97c50d",
+      "source_id": "for_f2cf36807e97c50d",
+      "relative_path": "datasets/raw/forensic_authentic/for_f2cf36807e97c50d__real_s0_56.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "4575913da9cea69011156a1d4e87b6896a7aa8023a3ec00500b6d61889d10564",
+      "dhash64": "a7d6b2ca8a2b8ec5"
+    },
+    {
+      "ref_id": "ref_00117_for_d1c7ee0588cc9473",
+      "source_id": "for_d1c7ee0588cc9473",
+      "relative_path": "datasets/raw/forensic_authentic/for_d1c7ee0588cc9473__real_s0_57.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7fe25f370994b3a34210742a52d6c2ba081b8f0ccef02d2417cecfd625badd9c",
+      "dhash64": "8080caca1bbfc48b"
+    },
+    {
+      "ref_id": "ref_00118_for_ffddb518ba6bbbcb",
+      "source_id": "for_ffddb518ba6bbbcb",
+      "relative_path": "datasets/raw/forensic_authentic/for_ffddb518ba6bbbcb__real_s0_58.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f075cdc74eec9e18518de5047a35dc9a4bbe48bff1acdbdade013332cf4990ee",
+      "dhash64": "fef9f1f9f9f0f0e0"
+    },
+    {
+      "ref_id": "ref_00119_for_29bd3b012c1109c1",
+      "source_id": "for_29bd3b012c1109c1",
+      "relative_path": "datasets/raw/forensic_authentic/for_29bd3b012c1109c1__real_s0_59.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "626f409bace1adbe1410441aead3644d9e6bc526e629e9684016fef00b4fa45c",
+      "dhash64": "2566e7c4c3d57f3c"
+    },
+    {
+      "ref_id": "ref_00120_for_3441356d9389a43f",
+      "source_id": "for_3441356d9389a43f",
+      "relative_path": "datasets/raw/forensic_authentic/for_3441356d9389a43f__real_s0_60.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c5999837eb7264758e749571d80fd0b455683829dc6b5e18d16dc3af76c67c56",
+      "dhash64": "04716d686d6c796a"
+    },
+    {
+      "ref_id": "ref_00121_for_a4620f82687dadb4",
+      "source_id": "for_a4620f82687dadb4",
+      "relative_path": "datasets/raw/forensic_authentic/for_a4620f82687dadb4__real_s0_61.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9c604b45fd894bba43052d868bd497b9d09ae7d7c14f4036ec7ecfec6f92d794",
+      "dhash64": "717276b69296a62d"
+    },
+    {
+      "ref_id": "ref_00122_for_ed069d21633b57a1",
+      "source_id": "for_ed069d21633b57a1",
+      "relative_path": "datasets/raw/forensic_authentic/for_ed069d21633b57a1__real_s0_62.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "839e215b0e58ce3d2dcddfcb82ec93c36360db82d07f15805c92fa9eb0f79025",
+      "dhash64": "c0c0e0a0aac363cb"
+    },
+    {
+      "ref_id": "ref_00123_for_d44e394cec7a4c49",
+      "source_id": "for_d44e394cec7a4c49",
+      "relative_path": "datasets/raw/forensic_authentic/for_d44e394cec7a4c49__real_s0_63.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3afe3cf040b39d38a2c503cb8993603e59ded0e9ec32714eb786407162696155",
+      "dhash64": "7878beb8fe9e8cc7"
+    },
+    {
+      "ref_id": "ref_00124_for_35cfc8996251a9ba",
+      "source_id": "for_35cfc8996251a9ba",
+      "relative_path": "datasets/raw/forensic_authentic/for_35cfc8996251a9ba__real_s0_64.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "54d67082739471a5ecf8366d53e80cbe71204b4e54899ed97d9976cb51221823",
+      "dhash64": "30e0c4f0c2f9f0f0"
+    },
+    {
+      "ref_id": "ref_00125_for_1cd439dbff110265",
+      "source_id": "for_1cd439dbff110265",
+      "relative_path": "datasets/raw/forensic_authentic/for_1cd439dbff110265__real_s0_65.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0c4dbfd83e116d7bccfab4da4f45fc31f050650e040452004679903c6b400043",
+      "dhash64": "159584d090808680"
+    },
+    {
+      "ref_id": "ref_00126_for_5cc30f01a876790c",
+      "source_id": "for_5cc30f01a876790c",
+      "relative_path": "datasets/raw/forensic_authentic/for_5cc30f01a876790c__real_s0_66.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8f2f533638de09b58c2eadada6e68c6c080357ae9604eda2abd35f2ef4f99785",
+      "dhash64": "436766c746292307"
+    },
+    {
+      "ref_id": "ref_00127_for_17a24fd378d89ba5",
+      "source_id": "for_17a24fd378d89ba5",
+      "relative_path": "datasets/raw/forensic_authentic/for_17a24fd378d89ba5__real_s0_67.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "555678b1edab1af8f94314929768fc18d1815c3703c10fb6b1e7fc5859badf6c",
+      "dhash64": "e8e8d084c48c79ab"
+    },
+    {
+      "ref_id": "ref_00128_for_f8bdabb80a6352ad",
+      "source_id": "for_f8bdabb80a6352ad",
+      "relative_path": "datasets/raw/forensic_authentic/for_f8bdabb80a6352ad__real_s0_68.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0bab0f1bbf9aaaa4e51885bb0037f2c683a74e3ba42f5801e3143d8ad45795f4",
+      "dhash64": "b0f0f85d6c593e5c"
+    },
+    {
+      "ref_id": "ref_00129_for_d424616b5d342c4a",
+      "source_id": "for_d424616b5d342c4a",
+      "relative_path": "datasets/raw/forensic_authentic/for_d424616b5d342c4a__real_s0_69.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b0f7996d75233834175433a723c8fec476989ea8db0202daf08f4d6955ab88de",
+      "dhash64": "f0f0f8466b3d5df1"
+    },
+    {
+      "ref_id": "ref_00130_for_3286ef9cd7575963",
+      "source_id": "for_3286ef9cd7575963",
+      "relative_path": "datasets/raw/forensic_authentic/for_3286ef9cd7575963__real_s0_70.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f27bfe46319dfdacb402d46c3af863d1008b2b4ca323dcebf5c66d61f06fc11d",
+      "dhash64": "f80e76665a7094da"
+    },
+    {
+      "ref_id": "ref_00131_for_04adce8ee23c40d3",
+      "source_id": "for_04adce8ee23c40d3",
+      "relative_path": "datasets/raw/forensic_authentic/for_04adce8ee23c40d3__real_s0_71.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "854881136950461cce6517fe12a1380e52ebd2930900374853c6a378428fee8a",
+      "dhash64": "fbbddf5e3d39b1b2"
+    },
+    {
+      "ref_id": "ref_00132_for_a35da544af3f1e1f",
+      "source_id": "for_a35da544af3f1e1f",
+      "relative_path": "datasets/raw/forensic_authentic/for_a35da544af3f1e1f__real_s0_72.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8d8f42495d74bfe17085c9362e042a6d5b339d592d0224a0543b5ab96f5277bf",
+      "dhash64": "cc9d557175e3f073"
+    },
+    {
+      "ref_id": "ref_00133_for_0f1df41515d7e130",
+      "source_id": "for_0f1df41515d7e130",
+      "relative_path": "datasets/raw/forensic_authentic/for_0f1df41515d7e130__real_s0_73.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a7d8e40c50c6f0bf06bad7f62466bfa72f902f1ea480979a6a927ad00182affb",
+      "dhash64": "382b25386022a634"
+    },
+    {
+      "ref_id": "ref_00134_for_447aa7b99449c6dc",
+      "source_id": "for_447aa7b99449c6dc",
+      "relative_path": "datasets/raw/forensic_authentic/for_447aa7b99449c6dc__real_s0_74.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3fffa9ecd2b66702060e292c2d050b0c2e6b4b1f268b555a526477e7b7d53d14",
+      "dhash64": "9c9c5d9c5c9d9ddc"
+    },
+    {
+      "ref_id": "ref_00135_for_39e8944b18de9bf6",
+      "source_id": "for_39e8944b18de9bf6",
+      "relative_path": "datasets/raw/forensic_authentic/for_39e8944b18de9bf6__real_s0_75.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1a8c11e6986ede76613bdf98882b978d8205a789c20a9bbc5caa6fd1202150d8",
+      "dhash64": "31fdc1ab57f7d79e"
+    },
+    {
+      "ref_id": "ref_00136_for_4286ae0567f725bf",
+      "source_id": "for_4286ae0567f725bf",
+      "relative_path": "datasets/raw/forensic_authentic/for_4286ae0567f725bf__real_s0_76.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9ac55db7c7cf4a538b7edcf1773225213da95aa0507505b53553f567cc718a48",
+      "dhash64": "cedec7fefcfcece0"
+    },
+    {
+      "ref_id": "ref_00137_for_71368240f1774d14",
+      "source_id": "for_71368240f1774d14",
+      "relative_path": "datasets/raw/forensic_authentic/for_71368240f1774d14__real_s0_77.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2f22d46ede3f1131e1ae11518e1db71aff402f1e0c2698047c5f4aea8f520b56",
+      "dhash64": "f0f9feffb7b3beff"
+    },
+    {
+      "ref_id": "ref_00138_for_3b12b65a555be8d4",
+      "source_id": "for_3b12b65a555be8d4",
+      "relative_path": "datasets/raw/forensic_authentic/for_3b12b65a555be8d4__real_s0_78.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0eb86e33f926553cb8decf9e02e97d99eb00812065a1d6c0b09a1da06d015dc3",
+      "dhash64": "381832b660e0f0e0"
+    },
+    {
+      "ref_id": "ref_00139_for_ee59dcba6bfeb7e9",
+      "source_id": "for_ee59dcba6bfeb7e9",
+      "relative_path": "datasets/raw/forensic_authentic/for_ee59dcba6bfeb7e9__real_s0_79.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "696720c5df44c6617ed44e8d51bd78f7921031f68fc3eb8f25b315d33f385389",
+      "dhash64": "effdd8dcf8647168"
+    },
+    {
+      "ref_id": "ref_00140_for_658a4746486e2cf1",
+      "source_id": "for_658a4746486e2cf1",
+      "relative_path": "datasets/raw/forensic_authentic/for_658a4746486e2cf1__real_s0_80.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "73db5f6ac53262834f8730558bbfe4bccc6613f8d64cb3a993821ed96d1df342",
+      "dhash64": "9bc3c1e872211b96"
+    },
+    {
+      "ref_id": "ref_00141_for_ad8d0081d5cb8ba0",
+      "source_id": "for_ad8d0081d5cb8ba0",
+      "relative_path": "datasets/raw/forensic_authentic/for_ad8d0081d5cb8ba0__real_s0_81.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b9acffae1433cd51be9b3a05b6d47963b162e84154e5a4324438d060d87420b7",
+      "dhash64": "03a9a3c141539392"
+    },
+    {
+      "ref_id": "ref_00142_for_4ec994e6692404e2",
+      "source_id": "for_4ec994e6692404e2",
+      "relative_path": "datasets/raw/forensic_authentic/for_4ec994e6692404e2__real_s0_82.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "57ba6121c06b0bb8e3e791a5c9b8327dc2b6ef97b592994e0ee52cc94107b7bb",
+      "dhash64": "c1e1b2f8ecd0a2e0"
+    },
+    {
+      "ref_id": "ref_00143_for_91f3025b517734e9",
+      "source_id": "for_91f3025b517734e9",
+      "relative_path": "datasets/raw/forensic_authentic/for_91f3025b517734e9__real_s0_83.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "61311b19b21ccdfbd58e566a06f9c5f204215469d2b199de2ba78a87e2cd72eb",
+      "dhash64": "e0b0a1d0a2a0a0a9"
+    },
+    {
+      "ref_id": "ref_00144_for_07d3b6146baeeb61",
+      "source_id": "for_07d3b6146baeeb61",
+      "relative_path": "datasets/raw/forensic_authentic/for_07d3b6146baeeb61__real_s0_84.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7fe98d57f09b0acc93df8193df3a39c54bce46cdfcd6adccde5ee9773b8d83c2",
+      "dhash64": "843535320e8edce4"
+    },
+    {
+      "ref_id": "ref_00145_for_cf816e1fecffb7a2",
+      "source_id": "for_cf816e1fecffb7a2",
+      "relative_path": "datasets/raw/forensic_authentic/for_cf816e1fecffb7a2__real_s0_85.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f101f6347a0b31b342d40f5e170caf299bbab07f3e24d2eb6a13a2277ed9a03c",
+      "dhash64": "3272707070296c4c"
+    },
+    {
+      "ref_id": "ref_00146_for_409bf1e8af00d780",
+      "source_id": "for_409bf1e8af00d780",
+      "relative_path": "datasets/raw/forensic_authentic/for_409bf1e8af00d780__real_s0_86.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c6dde253778f77290c17e1656d7ef0e402fc6c1af5b3b51f667caf43d8e00890",
+      "dhash64": "fdf979b9b9393939"
+    },
+    {
+      "ref_id": "ref_00147_for_1e76114d88f2bfee",
+      "source_id": "for_1e76114d88f2bfee",
+      "relative_path": "datasets/raw/forensic_authentic/for_1e76114d88f2bfee__real_s0_87.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9e0e1976f92af9c4f9289936645cd33f2c2da317d613af90aec99a3eac05ab7c",
+      "dhash64": "c6c7d47428914222"
+    },
+    {
+      "ref_id": "ref_00148_for_b8ed8ef022b185b9",
+      "source_id": "for_b8ed8ef022b185b9",
+      "relative_path": "datasets/raw/forensic_authentic/for_b8ed8ef022b185b9__real_s0_88.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6858c60f155e0365655425032419ba3a1af3ef9c09e524a79a99f2003d41a7ff",
+      "dhash64": "dee347269385c663"
+    },
+    {
+      "ref_id": "ref_00149_for_b15a15880cc3f31d",
+      "source_id": "for_b15a15880cc3f31d",
+      "relative_path": "datasets/raw/forensic_authentic/for_b15a15880cc3f31d__real_s0_89.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c289316c81b8d860a449a4c8d3a598a7ff40b23c196584603596d7f6fd0dacf4",
+      "dhash64": "74e4e0f0f8f8f810"
+    },
+    {
+      "ref_id": "ref_00150_for_ba366377a9099688",
+      "source_id": "for_ba366377a9099688",
+      "relative_path": "datasets/raw/forensic_authentic/for_ba366377a9099688__real_s0_90.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "4d341041652015fd5bbcf46fecc8b8d54bedac7730f749d1d493051f9bf8b6c7",
+      "dhash64": "cc7d332a3a4a2b2e"
+    },
+    {
+      "ref_id": "ref_00151_for_6c92ad031d12f1d0",
+      "source_id": "for_6c92ad031d12f1d0",
+      "relative_path": "datasets/raw/forensic_authentic/for_6c92ad031d12f1d0__real_s0_91.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "5b1d2c7f115b44be78db7bf1a7eb211d0128a47db8683044251ac347ae4f095a",
+      "dhash64": "c8fc3838a0e8e052"
+    },
+    {
+      "ref_id": "ref_00152_for_d12ea1f5529fd162",
+      "source_id": "for_d12ea1f5529fd162",
+      "relative_path": "datasets/raw/forensic_authentic/for_d12ea1f5529fd162__real_s0_92.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6d233af77c2c62739da16e95ecf7cf274b07ec461bd5f2e380e00be45c1cb88c",
+      "dhash64": "96ead25252723421"
+    },
+    {
+      "ref_id": "ref_00153_for_57325546abd1aa30",
+      "source_id": "for_57325546abd1aa30",
+      "relative_path": "datasets/raw/forensic_authentic/for_57325546abd1aa30__real_s0_93.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "66181540096e9fc3d3424e9e1a3f9680e1b73961f9708d40e07151f50ffee6cf",
+      "dhash64": "282b2363e3c30206"
+    },
+    {
+      "ref_id": "ref_00154_for_b4adcdee08c0f66a",
+      "source_id": "for_b4adcdee08c0f66a",
+      "relative_path": "datasets/raw/forensic_authentic/for_b4adcdee08c0f66a__real_s0_94.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "5835ad2f9aea88ec513742671b4c8b7018facb30671bc718887f7bbad69c014a",
+      "dhash64": "107062e4fcd8d8f4"
+    },
+    {
+      "ref_id": "ref_00155_for_a5b2cff23cb4ad5d",
+      "source_id": "for_a5b2cff23cb4ad5d",
+      "relative_path": "datasets/raw/forensic_authentic/for_a5b2cff23cb4ad5d__real_s0_95.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b91d6b7c7c50840f1ead597e366084e5de962850a384e5c26efccb77008b39b9",
+      "dhash64": "f839b1f470f4e870"
+    },
+    {
+      "ref_id": "ref_00156_for_885539a8e1037262",
+      "source_id": "for_885539a8e1037262",
+      "relative_path": "datasets/raw/forensic_authentic/for_885539a8e1037262__real_s0_96.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "47a7e513207a769d3075d083b4ecf1d675a5ae9e9a8184878f9e434ff1497328",
+      "dhash64": "aad082f2f9071333"
+    },
+    {
+      "ref_id": "ref_00157_for_3b716faa570dc47f",
+      "source_id": "for_3b716faa570dc47f",
+      "relative_path": "datasets/raw/forensic_authentic/for_3b716faa570dc47f__real_s0_97.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "48dddd61a7ce32d913a15661bb4db91ece5ef1b6f7e61eb4826fd06a11a04334",
+      "dhash64": "6ba9e923ac5426a3"
+    },
+    {
+      "ref_id": "ref_00158_for_9db6c9b618c9fa97",
+      "source_id": "for_9db6c9b618c9fa97",
+      "relative_path": "datasets/raw/forensic_authentic/for_9db6c9b618c9fa97__real_s0_98.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "72d84c68ef7b444a1b529ab7f122f7c7e4bf2e7280645c97af2117742abc3bb5",
+      "dhash64": "f8f0f1715d5d1434"
+    },
+    {
+      "ref_id": "ref_00159_for_4ad0b54af9473228",
+      "source_id": "for_4ad0b54af9473228",
+      "relative_path": "datasets/raw/forensic_authentic/for_4ad0b54af9473228__real_s0_99.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ab75ead8675a1681360f872878e80c44ecad527b5b3d603a354b2e2168f9da95",
+      "dhash64": "f0f810856429d0e0"
+    },
+    {
+      "ref_id": "ref_00160_for_bc9c42b3e8112ebd",
+      "source_id": "for_bc9c42b3e8112ebd",
+      "relative_path": "datasets/raw/forensic_authentic/for_bc9c42b3e8112ebd__real_s0_100.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ff165b09664045d7d668a6ce7ef9b15a6fb745ce02570e62c044febe4481c2c5",
+      "dhash64": "98e07566b0d899a8"
+    },
+    {
+      "ref_id": "ref_00161_for_cf6c569c879fda46",
+      "source_id": "for_cf6c569c879fda46",
+      "relative_path": "datasets/raw/forensic_authentic/for_cf6c569c879fda46__real_s0_101.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "10bc794fdd901a9be30d030f51afbd4c64558364b4652112adc467e08c2085c3",
+      "dhash64": "fde1e1c15cfcbea6"
+    },
+    {
+      "ref_id": "ref_00162_for_ff4e583a96081fef",
+      "source_id": "for_ff4e583a96081fef",
+      "relative_path": "datasets/raw/forensic_authentic/for_ff4e583a96081fef__real_s0_102.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7b0fde8e332eca3523b5db7c81a57812f2a94c9ff0c91ef41d585d51c510fa5e",
+      "dhash64": "ddd7d0b0b0b0b0f4"
+    },
+    {
+      "ref_id": "ref_00163_for_2e2048da75ca3257",
+      "source_id": "for_2e2048da75ca3257",
+      "relative_path": "datasets/raw/forensic_authentic/for_2e2048da75ca3257__real_s0_103.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d70921d764ab25b6b141a2d8611d3310a866b67f03b898d60ff97dd3795f93c4",
+      "dhash64": "7c5c5c781c18389b"
+    },
+    {
+      "ref_id": "ref_00164_for_5a815d225b2c4902",
+      "source_id": "for_5a815d225b2c4902",
+      "relative_path": "datasets/raw/forensic_authentic/for_5a815d225b2c4902__real_s0_104.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "bffcff679e288ddd1a3520e1c400bb88b9613d58f7d49cb4dd6713180a458938",
+      "dhash64": "47c9f8c9080fee6c"
+    },
+    {
+      "ref_id": "ref_00165_for_3104e84fc5f18a87",
+      "source_id": "for_3104e84fc5f18a87",
+      "relative_path": "datasets/raw/forensic_authentic/for_3104e84fc5f18a87__real_s0_105.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "791a4637dc238ec10a8b0790db010117827e9d07cea808ad2d48a9a0953b3a8b",
+      "dhash64": "120623170e0e0e1d"
+    },
+    {
+      "ref_id": "ref_00166_for_f4d6d487b5e8627e",
+      "source_id": "for_f4d6d487b5e8627e",
+      "relative_path": "datasets/raw/forensic_authentic/for_f4d6d487b5e8627e__real_s0_106.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "775e6b6a318c612e651ab18da18952a4d1fcdd84332ca784ad514355ee05dcb2",
+      "dhash64": "65a9a1b1b2b1f1f2"
+    },
+    {
+      "ref_id": "ref_00167_for_e938222308fd559b",
+      "source_id": "for_e938222308fd559b",
+      "relative_path": "datasets/raw/forensic_authentic/for_e938222308fd559b__real_s0_107.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d457b1f0e0ddf2cfa57c58d69262a02dff611f2fd5ccf3dd96ae30ff4b1a27b3",
+      "dhash64": "1011151511111012"
+    },
+    {
+      "ref_id": "ref_00168_for_16c8f92fb4147bd5",
+      "source_id": "for_16c8f92fb4147bd5",
+      "relative_path": "datasets/raw/forensic_authentic/for_16c8f92fb4147bd5__real_s0_108.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "84651d326efeed5800235858f629b215734d6887bcd28c9760aab5ff84609b6d",
+      "dhash64": "4d4dc969165ba3c0"
+    },
+    {
+      "ref_id": "ref_00169_for_f1f453b8993f2aef",
+      "source_id": "for_f1f453b8993f2aef",
+      "relative_path": "datasets/raw/forensic_authentic/for_f1f453b8993f2aef__real_s0_109.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a2304f08660050dd5bf4fea403976f35df9c320d605f71329a45e052e5fded98",
+      "dhash64": "cb8b0b1b57133335"
+    },
+    {
+      "ref_id": "ref_00170_for_f394426dea102ce6",
+      "source_id": "for_f394426dea102ce6",
+      "relative_path": "datasets/raw/forensic_authentic/for_f394426dea102ce6__real_s0_110.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6d92fc32d402cf1440fc578b53fdcd3dbbc895ce0a5d93923bbe39e130baefe7",
+      "dhash64": "3c7cd594e06000a4"
+    },
+    {
+      "ref_id": "ref_00171_for_5a653ee94847ef18",
+      "source_id": "for_5a653ee94847ef18",
+      "relative_path": "datasets/raw/forensic_authentic/for_5a653ee94847ef18__real_s0_111.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "5909e6d00090fc185f827d1b2c0cc3fdc2c3cedc8a6452426bf1300750fd6046",
+      "dhash64": "54c188a8bc98b89a"
+    },
+    {
+      "ref_id": "ref_00172_for_8be7645f895c7ccf",
+      "source_id": "for_8be7645f895c7ccf",
+      "relative_path": "datasets/raw/forensic_authentic/for_8be7645f895c7ccf__real_s0_112.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2a630982757be859864f92880f72fd7f9f032ad489146f0fd015bac21be18e4c",
+      "dhash64": "b99dade5e5ccc6e4"
+    },
+    {
+      "ref_id": "ref_00173_for_e4605ebf7858ee30",
+      "source_id": "for_e4605ebf7858ee30",
+      "relative_path": "datasets/raw/forensic_authentic/for_e4605ebf7858ee30__real_s0_113.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ec46ba5cecb3423e57619fd0a15011fbf76523261caf0a02a994b2310e837b8a",
+      "dhash64": "41615141c1818244"
+    },
+    {
+      "ref_id": "ref_00174_for_6f23d3a0499293ff",
+      "source_id": "for_6f23d3a0499293ff",
+      "relative_path": "datasets/raw/forensic_authentic/for_6f23d3a0499293ff__real_s0_114.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b9e8cdb19af955d2e4ed5a5d74679732bdd891b66de19583d0efba65cc900a1c",
+      "dhash64": "f0f0e0ec8e4f0635"
+    },
+    {
+      "ref_id": "ref_00175_for_bf9837f4e2eb605e",
+      "source_id": "for_bf9837f4e2eb605e",
+      "relative_path": "datasets/raw/forensic_authentic/for_bf9837f4e2eb605e__real_s0_115.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9d844053421b1623a29f3a9ba9e526e5867c0c40d7e33af82f02eeb13790e7e7",
+      "dhash64": "c7cf97e7e5e7674c"
+    },
+    {
+      "ref_id": "ref_00176_for_d571d5baf247c6dc",
+      "source_id": "for_d571d5baf247c6dc",
+      "relative_path": "datasets/raw/forensic_authentic/for_d571d5baf247c6dc__real_s0_116.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1e5e50b8c9d55f057bc2735082b5f515a8120a20d1d2cc08ff2fdcf7233f04d2",
+      "dhash64": "86c9c1e064e0b4aa"
+    },
+    {
+      "ref_id": "ref_00177_for_57f0dbaf02d08233",
+      "source_id": "for_57f0dbaf02d08233",
+      "relative_path": "datasets/raw/forensic_authentic/for_57f0dbaf02d08233__real_s0_117.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "71eda14cc269a64bb79c7cc3a8b16f17919ba528a1a352042aa72e9a64d68245",
+      "dhash64": "f4fad8859094d044"
+    },
+    {
+      "ref_id": "ref_00178_for_bb844bda0da62591",
+      "source_id": "for_bb844bda0da62591",
+      "relative_path": "datasets/raw/forensic_authentic/for_bb844bda0da62591__real_s0_118.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "af7f42110ec4bf669099d153d33ed5b3c67eb2274d6afff24c048926799cfaca",
+      "dhash64": "ababb8707870e8f0"
+    },
+    {
+      "ref_id": "ref_00179_for_de9dc9bde371ba80",
+      "source_id": "for_de9dc9bde371ba80",
+      "relative_path": "datasets/raw/forensic_authentic/for_de9dc9bde371ba80__real_s0_119.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "316ef54165c4c1c011108889df91f7da21df9da1588fb330c86ffb74cac1b555",
+      "dhash64": "384626e80c5c0e4f"
+    },
+    {
+      "ref_id": "ref_00180_for_4f6f8954616738ab",
+      "source_id": "for_4f6f8954616738ab",
+      "relative_path": "datasets/raw/forensic_authentic/for_4f6f8954616738ab__real_s0_120.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "fe1edb0fcebce24b54a00b4edeb8519c201c04ba150a8b1da631f14c9b2efba4",
+      "dhash64": "f0ccce962e3438d0"
+    },
+    {
+      "ref_id": "ref_00181_for_4a63d90323825747",
+      "source_id": "for_4a63d90323825747",
+      "relative_path": "datasets/raw/forensic_authentic/for_4a63d90323825747__real_s0_121.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "432d6f3ed159053202359de79f99052ffd89604528239a3d589488ed9a6b413e",
+      "dhash64": "0b0e6c2f293cbc7c"
+    },
+    {
+      "ref_id": "ref_00182_for_7083e557080bd28f",
+      "source_id": "for_7083e557080bd28f",
+      "relative_path": "datasets/raw/forensic_authentic/for_7083e557080bd28f__real_s0_122.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ea3c32510d9ccb474daec74181af1ac0fad3cec339a8847ece084f190c31004b",
+      "dhash64": "e48cace4f4dd9361"
+    },
+    {
+      "ref_id": "ref_00183_for_f24b0fa791cb701f",
+      "source_id": "for_f24b0fa791cb701f",
+      "relative_path": "datasets/raw/forensic_authentic/for_f24b0fa791cb701f__real_s0_123.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6fdeaa0c013bfa18a9f375925cf1282f60bf629b20a4fd311ba3c478d0fe76c6",
+      "dhash64": "b2b3abb9e2899401"
+    },
+    {
+      "ref_id": "ref_00184_for_f570274db5fb9605",
+      "source_id": "for_f570274db5fb9605",
+      "relative_path": "datasets/raw/forensic_authentic/for_f570274db5fb9605__real_s0_124.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6ef9246d93a3eb28549fc097d066d114d398d9ad142f999c9dbc8b4f9f12883f",
+      "dhash64": "08888c8fef9fe7eb"
+    },
+    {
+      "ref_id": "ref_00185_for_a34e2b25d1f0bdde",
+      "source_id": "for_a34e2b25d1f0bdde",
+      "relative_path": "datasets/raw/forensic_authentic/for_a34e2b25d1f0bdde__real_s0_125.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ad2fb36e839dbf2166eda3f0aa562390dbf6fdb265a09f1a3436d41e36bc18b8",
+      "dhash64": "662331298c10d0d4"
+    },
+    {
+      "ref_id": "ref_00186_for_f8061081e555ce86",
+      "source_id": "for_f8061081e555ce86",
+      "relative_path": "datasets/raw/forensic_authentic/for_f8061081e555ce86__real_s0_126.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d59493b827e9088e863569213e10d572cddebfa4cb06db45d093c7fdaa9cb7f5",
+      "dhash64": "8e8cdfedcd4c8e85"
+    },
+    {
+      "ref_id": "ref_00187_for_de8c7efef0729796",
+      "source_id": "for_de8c7efef0729796",
+      "relative_path": "datasets/raw/forensic_authentic/for_de8c7efef0729796__real_s0_127.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "15071a451fad73d6a5f7796fa5435720bc584669f4e3e3b8e7e3786c26e57884",
+      "dhash64": "08080848c8c848da"
+    },
+    {
+      "ref_id": "ref_00188_for_d80e46a4fb78bdb6",
+      "source_id": "for_d80e46a4fb78bdb6",
+      "relative_path": "datasets/raw/forensic_authentic/for_d80e46a4fb78bdb6__real_s0_128.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d444f2c72dd9d47faa2748547881c03b02bb61b39805c918cdbb0720414e3e9b",
+      "dhash64": "5cc8caad4c7c6440"
+    },
+    {
+      "ref_id": "ref_00189_for_4cf7707155f19084",
+      "source_id": "for_4cf7707155f19084",
+      "relative_path": "datasets/raw/forensic_authentic/for_4cf7707155f19084__real_s0_129.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "18781ee5d033f0ff3be0f39048952e9e2dfa55372a8143dee51eda7dcf3226df",
+      "dhash64": "e150328886891ac9"
+    },
+    {
+      "ref_id": "ref_00190_for_be7ddc1a0a6141ef",
+      "source_id": "for_be7ddc1a0a6141ef",
+      "relative_path": "datasets/raw/forensic_authentic/for_be7ddc1a0a6141ef__real_s0_130.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "12bce317fd26f9e159844d6293f00e13f4cfc86cecf7323552f1501fdbd1a6cd",
+      "dhash64": "cb603e77b04162d3"
+    },
+    {
+      "ref_id": "ref_00191_for_0bf22e953b435489",
+      "source_id": "for_0bf22e953b435489",
+      "relative_path": "datasets/raw/forensic_authentic/for_0bf22e953b435489__real_s0_131.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b03efe4389d03728a0324f669f115dcd349a10019f0468b8ecb0766b7e027535",
+      "dhash64": "f8c8f0d0f6cdd3d1"
+    },
+    {
+      "ref_id": "ref_00192_for_24fbc080e94f222d",
+      "source_id": "for_24fbc080e94f222d",
+      "relative_path": "datasets/raw/forensic_authentic/for_24fbc080e94f222d__real_s0_132.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "fe9e27c57acef623afae8119848dbf87486fc7e7a79b43b7ef6470857dba6792",
+      "dhash64": "8f15dcde8eeac4a4"
+    },
+    {
+      "ref_id": "ref_00193_for_e4017ef51f9acfff",
+      "source_id": "for_e4017ef51f9acfff",
+      "relative_path": "datasets/raw/forensic_authentic/for_e4017ef51f9acfff__real_s0_133.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ee5943d1863564013a18755348b11ff160cac574a3d3120fc3796e4b9a1f355a",
+      "dhash64": "3218098787bb8e0c"
+    },
+    {
+      "ref_id": "ref_00194_for_aaa0beebb4d158b7",
+      "source_id": "for_aaa0beebb4d158b7",
+      "relative_path": "datasets/raw/forensic_authentic/for_aaa0beebb4d158b7__real_s0_134.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "280acffc42a7fe4fd992a2ce53796b837f576d2f048db48619de1716dd1b6c84",
+      "dhash64": "eeeae8e8f8a8a0a0"
+    },
+    {
+      "ref_id": "ref_00195_for_e3ce66de9898ac28",
+      "source_id": "for_e3ce66de9898ac28",
+      "relative_path": "datasets/raw/forensic_authentic/for_e3ce66de9898ac28__real_s0_135.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "77987b9523ad4d6246eca77db6a2c83d7e93cf1147f71d6ebe55fc6d7f172504",
+      "dhash64": "444ccca0dcda2a2c"
+    },
+    {
+      "ref_id": "ref_00196_for_cc5e90bec46e6372",
+      "source_id": "for_cc5e90bec46e6372",
+      "relative_path": "datasets/raw/forensic_authentic/for_cc5e90bec46e6372__real_s0_136.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "bbe3e5f0613c82cb2ded94942f87b37fd03291d1193e357636f47e3a256e0461",
+      "dhash64": "90a595f7e4a46476"
+    },
+    {
+      "ref_id": "ref_00197_for_bbb281b87bc34720",
+      "source_id": "for_bbb281b87bc34720",
+      "relative_path": "datasets/raw/forensic_authentic/for_bbb281b87bc34720__real_s0_137.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "cd84e8c7f6f10d6929eb91ec6db7ad28dd8aec0c75e0b5b74c6ff5cb3c051a85",
+      "dhash64": "61c01c7120219919"
+    },
+    {
+      "ref_id": "ref_00198_for_fdf10775caa55aa9",
+      "source_id": "for_fdf10775caa55aa9",
+      "relative_path": "datasets/raw/forensic_authentic/for_fdf10775caa55aa9__real_s0_138.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "81a0de6b6250286d57e86532193800df61c586ef58d39b84609fd94b72ba3ad2",
+      "dhash64": "f5ece5b0682da4aa"
+    },
+    {
+      "ref_id": "ref_00199_for_dbb85cfaa2edf227",
+      "source_id": "for_dbb85cfaa2edf227",
+      "relative_path": "datasets/raw/forensic_authentic/for_dbb85cfaa2edf227__real_s0_139.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "048c44e38b633d58892aff603dcce124a038a9a356b6c9a3a5f5c1e6c830c455",
+      "dhash64": "d93130b81b3b3574"
+    },
+    {
+      "ref_id": "ref_00200_for_e04d0e14d2c1941b",
+      "source_id": "for_e04d0e14d2c1941b",
+      "relative_path": "datasets/raw/forensic_authentic/for_e04d0e14d2c1941b__real_s0_140.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0d8354053b6d35bc7fc4ded035c2bcee0518cea1e17bf8a48b37cdd6f59fcd32",
+      "dhash64": "f8f0f9b8f171f5f4"
+    },
+    {
+      "ref_id": "ref_00201_for_3d60405301b3cc5d",
+      "source_id": "for_3d60405301b3cc5d",
+      "relative_path": "datasets/raw/forensic_authentic/for_3d60405301b3cc5d__real_s0_141.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "082f7a2aa3dd72e9550b4a565eddb49c7896d46eff4dd4d4bc2524ed4686f861",
+      "dhash64": "a5659696167610cb"
+    },
+    {
+      "ref_id": "ref_00202_for_97b174bb296a2343",
+      "source_id": "for_97b174bb296a2343",
+      "relative_path": "datasets/raw/forensic_authentic/for_97b174bb296a2343__real_s0_142.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "58d041f052d106f58848841dee8e537c50509031ea4a86b7cf2ea7ed4e1e4e60",
+      "dhash64": "eab3ed9b9a1704db"
+    },
+    {
+      "ref_id": "ref_00203_for_b8b700df0774c133",
+      "source_id": "for_b8b700df0774c133",
+      "relative_path": "datasets/raw/forensic_authentic/for_b8b700df0774c133__real_s0_143.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e992ff5557a7b0e857c1a511ce00ee2f2668b9ddd8eb2d3710f4bbd292d0fb59",
+      "dhash64": "6c78783838387878"
+    },
+    {
+      "ref_id": "ref_00204_for_29e35d97faefea4c",
+      "source_id": "for_29e35d97faefea4c",
+      "relative_path": "datasets/raw/forensic_authentic/for_29e35d97faefea4c__real_s0_144.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "dfcb11161cb072b883f295c0eaa70de705a213747b14db6a32fac61619d1833e",
+      "dhash64": "c0c081606c048840"
+    },
+    {
+      "ref_id": "ref_00205_for_863ce719a81c318f",
+      "source_id": "for_863ce719a81c318f",
+      "relative_path": "datasets/raw/forensic_authentic/for_863ce719a81c318f__real_s0_145.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a3dab3d8d4bf6664a100067fb0505cfd1584744d27b4372e6e210d1f76ff032a",
+      "dhash64": "99d8f8b446c6a4c4"
+    },
+    {
+      "ref_id": "ref_00206_for_0d0ace78f71a405b",
+      "source_id": "for_0d0ace78f71a405b",
+      "relative_path": "datasets/raw/forensic_authentic/for_0d0ace78f71a405b__real_s0_146.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "11499f0a3c18246af19280a845d695afd00fdafa16589042a41ffb8bf673a0e4",
+      "dhash64": "80808080c07c6a3a"
+    },
+    {
+      "ref_id": "ref_00207_for_487da0fd0fe15bd4",
+      "source_id": "for_487da0fd0fe15bd4",
+      "relative_path": "datasets/raw/forensic_authentic/for_487da0fd0fe15bd4__real_s0_147.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c9932f6b3a876d4baf305ac65c5fca565e73ebcab4703157349ca43f0afdeb5e",
+      "dhash64": "f0faf4cafeeaeeec"
+    },
+    {
+      "ref_id": "ref_00208_for_26dffc53ebcc41bd",
+      "source_id": "for_26dffc53ebcc41bd",
+      "relative_path": "datasets/raw/forensic_authentic/for_26dffc53ebcc41bd__real_s0_148.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "eb6fb520774e5e7870f5b46c84279a1cec17339b84e3f64feff723d8319b7de0",
+      "dhash64": "b0b999387cdafcf8"
+    },
+    {
+      "ref_id": "ref_00209_for_f9bf8bfe4d2320c0",
+      "source_id": "for_f9bf8bfe4d2320c0",
+      "relative_path": "datasets/raw/forensic_authentic/for_f9bf8bfe4d2320c0__real_s0_149.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2e6f0ef688d68fd2f05b37cacc5342d7f06485b54f109fcfc00dd9a348bc5e3e",
+      "dhash64": "e010651553722296"
+    },
+    {
+      "ref_id": "ref_00210_for_70763b8dec3cbca2",
+      "source_id": "for_70763b8dec3cbca2",
+      "relative_path": "datasets/raw/forensic_authentic/for_70763b8dec3cbca2__real_s0_150.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "49c7e23acecda7bec967fc8aac5d84778a331bc36851d8e0ea3d232b41186965",
+      "dhash64": "f1e9e9f9f5dfcf0f"
+    },
+    {
+      "ref_id": "ref_00211_for_27984e7972c31579",
+      "source_id": "for_27984e7972c31579",
+      "relative_path": "datasets/raw/forensic_authentic/for_27984e7972c31579__real_s0_151.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6844b1c9740fa3840a647d1bf0529ee6f86ee4501ac962b7b6011178f6f51506",
+      "dhash64": "1e69246943e274b3"
+    },
+    {
+      "ref_id": "ref_00212_for_8fe7d885feb4295f",
+      "source_id": "for_8fe7d885feb4295f",
+      "relative_path": "datasets/raw/forensic_authentic/for_8fe7d885feb4295f__real_s0_152.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "23b61f60fccb3fbb9e6bb7e21260893561c0643d8eb7824c68a723f706035f69",
+      "dhash64": "f31919b92d33cf87"
+    },
+    {
+      "ref_id": "ref_00213_for_56980fbdfff01b18",
+      "source_id": "for_56980fbdfff01b18",
+      "relative_path": "datasets/raw/forensic_authentic/for_56980fbdfff01b18__real_s0_153.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1b7076a90b6899d51f6269965a3f31268a4626a05c2279242807026312fd8ac2",
+      "dhash64": "c4d454d6cce9295d"
+    },
+    {
+      "ref_id": "ref_00214_for_1b1e093a13426497",
+      "source_id": "for_1b1e093a13426497",
+      "relative_path": "datasets/raw/forensic_authentic/for_1b1e093a13426497__real_s0_154.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "03e5c2932022da5878d6977967b3e7280265b29f287f9194da435d2396723d3c",
+      "dhash64": "af696badac7c62f6"
+    },
+    {
+      "ref_id": "ref_00215_for_7b4317e41ee4a623",
+      "source_id": "for_7b4317e41ee4a623",
+      "relative_path": "datasets/raw/forensic_authentic/for_7b4317e41ee4a623__real_s0_155.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0d1a1394ee489f3e2195718b74822a7b6a05fbb4eae5dcc0c574d0ac7803d1f3",
+      "dhash64": "ccccccc8e0b3731e"
+    },
+    {
+      "ref_id": "ref_00216_for_fe985a1d31035873",
+      "source_id": "for_fe985a1d31035873",
+      "relative_path": "datasets/raw/forensic_authentic/for_fe985a1d31035873__real_s0_156.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "63384b8d9d5e7ae67ad86be56fcc1ff5bb0be7c1e7d561796943f57cc807a560",
+      "dhash64": "d090d444c3e3e5f1"
+    },
+    {
+      "ref_id": "ref_00217_for_fa58d4b49f2478c0",
+      "source_id": "for_fa58d4b49f2478c0",
+      "relative_path": "datasets/raw/forensic_authentic/for_fa58d4b49f2478c0__real_s0_157.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2019710e4386a72b81e0d7dfed4e5dd8fa920c04a5554bd7ddc2267acc3b534a",
+      "dhash64": "3898fcf138f8f8f8"
+    },
+    {
+      "ref_id": "ref_00218_for_835a90a070612655",
+      "source_id": "for_835a90a070612655",
+      "relative_path": "datasets/raw/forensic_authentic/for_835a90a070612655__real_s0_158.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e11d840730ba4c849be0b41988f4e09108347c88f9cb3a5d8747b344a54523f3",
+      "dhash64": "985951a523ecccc4"
+    },
+    {
+      "ref_id": "ref_00219_for_3feaff7701adbffb",
+      "source_id": "for_3feaff7701adbffb",
+      "relative_path": "datasets/raw/forensic_authentic/for_3feaff7701adbffb__real_s0_159.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c718029e710a8ad8c478e9ce5bc4cd6ed878a9392f22b5069871e2e3330a7ccb",
+      "dhash64": "828386c260707050"
+    },
+    {
+      "ref_id": "ref_00220_for_a0f5a685d8457338",
+      "source_id": "for_a0f5a685d8457338",
+      "relative_path": "datasets/raw/forensic_authentic/for_a0f5a685d8457338__real_s0_160.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c29821ad12a099fc9064d5defbddfc05a5410b76bc480f744b564f26abd75f40",
+      "dhash64": "3e6ee6d9d99cd026"
+    },
+    {
+      "ref_id": "ref_00221_for_1d217d2b2a512e2e",
+      "source_id": "for_1d217d2b2a512e2e",
+      "relative_path": "datasets/raw/forensic_authentic/for_1d217d2b2a512e2e__real_s0_161.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6fdc82c7091f431f473d07b1f6d8588200c70286014e3b1691f596d3648b074b",
+      "dhash64": "fcf8c8f0e0f0a2d0"
+    },
+    {
+      "ref_id": "ref_00222_for_95c667e51b1ad5a4",
+      "source_id": "for_95c667e51b1ad5a4",
+      "relative_path": "datasets/raw/forensic_authentic/for_95c667e51b1ad5a4__real_s0_162.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c39da84e7320da3c734e4852b65fc657d933f7c28fdad25dfa660f81561bac60",
+      "dhash64": "f8fbe3c373f1e85c"
+    },
+    {
+      "ref_id": "ref_00223_for_4feee93918b92420",
+      "source_id": "for_4feee93918b92420",
+      "relative_path": "datasets/raw/forensic_authentic/for_4feee93918b92420__real_s0_163.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9564d9a439c87f334247e8a97961a03d2b98178a38cd95534169666442600ac7",
+      "dhash64": "e0f8f8f8b0219082"
+    },
+    {
+      "ref_id": "ref_00224_for_b266bd48566af761",
+      "source_id": "for_b266bd48566af761",
+      "relative_path": "datasets/raw/forensic_authentic/for_b266bd48566af761__real_s0_164.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "927edda9e6098597f4e2f3abc00c73d0c362d664adfb38cb44911107c5b7e57b",
+      "dhash64": "460687c7979f1e1c"
+    },
+    {
+      "ref_id": "ref_00225_for_ffac2f87e506c9d2",
+      "source_id": "for_ffac2f87e506c9d2",
+      "relative_path": "datasets/raw/forensic_authentic/for_ffac2f87e506c9d2__real_s0_165.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e6fa70a208450e33aa977b9a9c13c90a8392816dde895a20285ef57b7245fc34",
+      "dhash64": "0b292c24262c2652"
+    },
+    {
+      "ref_id": "ref_00226_for_9a31dc61b0644609",
+      "source_id": "for_9a31dc61b0644609",
+      "relative_path": "datasets/raw/forensic_authentic/for_9a31dc61b0644609__real_s0_166.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7d82d3df329aea340a667ce4b12e65874f20ffe3875495730a950529d0aa463f",
+      "dhash64": "67068a9b8f2a2c14"
+    },
+    {
+      "ref_id": "ref_00227_for_ca598ef266b46599",
+      "source_id": "for_ca598ef266b46599",
+      "relative_path": "datasets/raw/forensic_authentic/for_ca598ef266b46599__real_s0_167.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1c30bf1bb6a5f48609c59ba5771e281ccf135d5695ec3a9b9ddbeb30465b3e8a",
+      "dhash64": "c4950f2f293b1bbc"
+    },
+    {
+      "ref_id": "ref_00228_for_bf87011af4ad5aba",
+      "source_id": "for_bf87011af4ad5aba",
+      "relative_path": "datasets/raw/forensic_authentic/for_bf87011af4ad5aba__real_s0_168.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d4f09ee3e466e9498163becbbd3302cef3ff0bd31bf4dac3c614117e32af1a47",
+      "dhash64": "878fafade4d47068"
+    },
+    {
+      "ref_id": "ref_00229_for_eeb338c428672f88",
+      "source_id": "for_eeb338c428672f88",
+      "relative_path": "datasets/raw/forensic_authentic/for_eeb338c428672f88__real_s0_169.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8ef6689db2043802caa2d9c8038937677f38645bfdf2571665b389b04a400cd4",
+      "dhash64": "c02009164c3b3130"
+    },
+    {
+      "ref_id": "ref_00230_for_4698bcc0e2d76221",
+      "source_id": "for_4698bcc0e2d76221",
+      "relative_path": "datasets/raw/forensic_authentic/for_4698bcc0e2d76221__real_s0_170.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "83103780931607197fd69ce230bd4c3d246933fdfa1854bf5c5be1f6f25352c4",
+      "dhash64": "f8e07272525171ea"
+    },
+    {
+      "ref_id": "ref_00231_for_0438d074cde6819d",
+      "source_id": "for_0438d074cde6819d",
+      "relative_path": "datasets/raw/forensic_authentic/for_0438d074cde6819d__real_s0_171.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "0a05427e368e496f854c7184d8e9dfec648aeb52966dc1a91dfa52e977b0c9ba",
+      "dhash64": "fffd39f1f1662c98"
+    },
+    {
+      "ref_id": "ref_00232_for_6f5e50b65624fd3b",
+      "source_id": "for_6f5e50b65624fd3b",
+      "relative_path": "datasets/raw/forensic_authentic/for_6f5e50b65624fd3b__real_s0_172.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7c5b38a9736e6509f27a5b025662c2508dcb18d1abdd6bebbd8ed320b28f7476",
+      "dhash64": "3ec78484cf96f3e6"
+    },
+    {
+      "ref_id": "ref_00233_for_f79a4fc0f57a5e8a",
+      "source_id": "for_f79a4fc0f57a5e8a",
+      "relative_path": "datasets/raw/forensic_authentic/for_f79a4fc0f57a5e8a__real_s0_173.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8470203d98e23262baa3f822f053c4a5c0905a500b21f65361536b27d4309490",
+      "dhash64": "e0e0e0e0e0e2eae0"
+    },
+    {
+      "ref_id": "ref_00234_for_41cbfb57ff462ce9",
+      "source_id": "for_41cbfb57ff462ce9",
+      "relative_path": "datasets/raw/forensic_authentic/for_41cbfb57ff462ce9__real_s0_174.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "04c1928305087d60392b51ec07c4d12414eaec4d7112f49b4d094bdb375142bf",
+      "dhash64": "faa6be9e2c2e63e6"
+    },
+    {
+      "ref_id": "ref_00235_for_e15fd231e332a158",
+      "source_id": "for_e15fd231e332a158",
+      "relative_path": "datasets/raw/forensic_authentic/for_e15fd231e332a158__real_s0_175.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9edb525181c128d487333fde059acb0b53b268683c9cf8d1a8eca435874f126f",
+      "dhash64": "87469cbcecac98d1"
+    },
+    {
+      "ref_id": "ref_00236_for_cc6f3a94e4781b14",
+      "source_id": "for_cc6f3a94e4781b14",
+      "relative_path": "datasets/raw/forensic_authentic/for_cc6f3a94e4781b14__real_s0_176.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8edc550b9bc3943d23b430d9bbb8f061e474c435e06db06f43432b1211952182",
+      "dhash64": "fcfbacb6b6f65253"
+    },
+    {
+      "ref_id": "ref_00237_for_9b6fe0f98e6a01ae",
+      "source_id": "for_9b6fe0f98e6a01ae",
+      "relative_path": "datasets/raw/forensic_authentic/for_9b6fe0f98e6a01ae__real_s0_177.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "168b83394039e41db9682d9d7b6d1159ab6b810ec0b6bb85439b8e93aab8b437",
+      "dhash64": "1869c9cc8c9c9820"
+    },
+    {
+      "ref_id": "ref_00238_for_1a83a16bdfbcd62a",
+      "source_id": "for_1a83a16bdfbcd62a",
+      "relative_path": "datasets/raw/forensic_authentic/for_1a83a16bdfbcd62a__real_s0_178.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "fe5d1071ec33d79df2753ea33d6d8e9f81b72b6a44e62320b3c3ec1fe86168a2",
+      "dhash64": "f0b1a3a596d6bcb0"
+    },
+    {
+      "ref_id": "ref_00239_for_eb5deb1a2df8dbf6",
+      "source_id": "for_eb5deb1a2df8dbf6",
+      "relative_path": "datasets/raw/forensic_authentic/for_eb5deb1a2df8dbf6__real_s0_179.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a81efd62a78c6bf3c7d82ecead0ddf5e0cacbfc2dcc8979bc7f8211a5a60c94a",
+      "dhash64": "e41ca42a27150d1b"
+    },
+    {
+      "ref_id": "ref_00240_for_355b307e3a948280",
+      "source_id": "for_355b307e3a948280",
+      "relative_path": "datasets/raw/forensic_authentic/for_355b307e3a948280__real_s0_180.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "807ae91856c4b92063339e55c3d04d0ffe35deeb7e09b06530b56e49d97ba6ef",
+      "dhash64": "f07237332f8f9f0f"
+    },
+    {
+      "ref_id": "ref_00241_for_3bd2b1a9b4097c2a",
+      "source_id": "for_3bd2b1a9b4097c2a",
+      "relative_path": "datasets/raw/forensic_authentic/for_3bd2b1a9b4097c2a__real_s0_181.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2f8e3864cac0fc5514a45081caf5ce48a3ae6221b6eb7b89bc036ed5a39d3698",
+      "dhash64": "dddddccf4e07613a"
+    },
+    {
+      "ref_id": "ref_00242_for_53081e63bdd11188",
+      "source_id": "for_53081e63bdd11188",
+      "relative_path": "datasets/raw/forensic_authentic/for_53081e63bdd11188__real_s0_182.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1d86eabd0d7987210f59be39688ebb91115447637c9d645bd2a39c1b88f94344",
+      "dhash64": "dfef6f5c5c5c5cd9"
+    },
+    {
+      "ref_id": "ref_00243_for_14aec49b9f594040",
+      "source_id": "for_14aec49b9f594040",
+      "relative_path": "datasets/raw/forensic_authentic/for_14aec49b9f594040__real_s0_183.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b9daa8c04924b99af97d829cc307b6edb1bde00fe6fa1420796b8a1649c0008d",
+      "dhash64": "08080a0808080888"
+    },
+    {
+      "ref_id": "ref_00244_for_df5cb957dfa28834",
+      "source_id": "for_df5cb957dfa28834",
+      "relative_path": "datasets/raw/forensic_authentic/for_df5cb957dfa28834__real_s0_184.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "958ac58158bf8710475c32519230be5ec78f2a96616989a5123d3d7f3a604cc0",
+      "dhash64": "f2dbb3fbffdfdbe3"
+    },
+    {
+      "ref_id": "ref_00245_for_6e71962e0b51af51",
+      "source_id": "for_6e71962e0b51af51",
+      "relative_path": "datasets/raw/forensic_authentic/for_6e71962e0b51af51__real_s0_185.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "88fcf181c69184b46b0522b22a08a3c183384cad3403692d70406e91a55bda8f",
+      "dhash64": "e9686dcc4d4cd198"
+    },
+    {
+      "ref_id": "ref_00246_for_b6dd99a067b8ba53",
+      "source_id": "for_b6dd99a067b8ba53",
+      "relative_path": "datasets/raw/forensic_authentic/for_b6dd99a067b8ba53__real_s0_186.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "559a2108964b3c3ffe8bf51dacf6921d1952eca63e5de8fdd7e7d35990b0420f",
+      "dhash64": "fef6cbc1b13164f8"
+    },
+    {
+      "ref_id": "ref_00247_for_bd21a52d03f94bdd",
+      "source_id": "for_bd21a52d03f94bdd",
+      "relative_path": "datasets/raw/forensic_authentic/for_bd21a52d03f94bdd__real_s0_187.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ae4ab136c6b8dc6e357f20840690ae84a3d6b73639312e8cfef6718aa880a265",
+      "dhash64": "9cf0488c9cd0c0c0"
+    },
+    {
+      "ref_id": "ref_00248_for_5189ce3968bf0c6c",
+      "source_id": "for_5189ce3968bf0c6c",
+      "relative_path": "datasets/raw/forensic_authentic/for_5189ce3968bf0c6c__real_s0_188.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "7578abbe25dce9e6df6d63a1d75f5fdfb8a565140f1ba9aba3f4d898fb20a8b4",
+      "dhash64": "fcfefefffef2f6fa"
+    },
+    {
+      "ref_id": "ref_00249_for_1b3250cd33fddc42",
+      "source_id": "for_1b3250cd33fddc42",
+      "relative_path": "datasets/raw/forensic_authentic/for_1b3250cd33fddc42__real_s0_189.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "99c02df6cecc92885656807b4bf70075eae7fba6ef2a23c362168c2606207cb5",
+      "dhash64": "b00e041084535a88"
+    },
+    {
+      "ref_id": "ref_00250_for_0066d27da0998b1d",
+      "source_id": "for_0066d27da0998b1d",
+      "relative_path": "datasets/raw/forensic_authentic/for_0066d27da0998b1d__real_s0_190.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1138e8ff5ee4102c622d5c0d0da8838e7c5f9ce67cff2db188b54ffd01abbba1",
+      "dhash64": "40c8fcbc9b8d19e3"
+    },
+    {
+      "ref_id": "ref_00251_for_a639b17d4cc69d85",
+      "source_id": "for_a639b17d4cc69d85",
+      "relative_path": "datasets/raw/forensic_authentic/for_a639b17d4cc69d85__real_s0_191.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "82807a4e9aaadc7e1f38991e1ea3bbf6af5e2dec31faeffdcbf2ce4a17cbe9fe",
+      "dhash64": "83164af2b0a6ce8e"
+    },
+    {
+      "ref_id": "ref_00252_for_4f040a3d4a0516d2",
+      "source_id": "for_4f040a3d4a0516d2",
+      "relative_path": "datasets/raw/forensic_authentic/for_4f040a3d4a0516d2__real_s0_192.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "2b72889a96945c190877573cd80eefdd6e32cf141d91ea7a180b46eaa2b1ade9",
+      "dhash64": "b5d2c9eaf1f1cb5a"
+    },
+    {
+      "ref_id": "ref_00253_for_0cd5894844c42700",
+      "source_id": "for_0cd5894844c42700",
+      "relative_path": "datasets/raw/forensic_authentic/for_0cd5894844c42700__real_s0_193.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "83d2e86567a49d6e6e15088b00460a0e5d3659aa326615490c65295d9b52af23",
+      "dhash64": "8000000090e0c080"
+    },
+    {
+      "ref_id": "ref_00254_for_e4b3ff5cb48d0ec5",
+      "source_id": "for_e4b3ff5cb48d0ec5",
+      "relative_path": "datasets/raw/forensic_authentic/for_e4b3ff5cb48d0ec5__real_s0_194.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6af6f1046c65e586705449a6ae0211652052a493211576a4ac2b96a47f869cbe",
+      "dhash64": "84eb72664c55e5c6"
+    },
+    {
+      "ref_id": "ref_00255_for_be627625cd17c7dd",
+      "source_id": "for_be627625cd17c7dd",
+      "relative_path": "datasets/raw/forensic_authentic/for_be627625cd17c7dd__real_s0_195.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "8ed41d7a3f3fdc346ed9dfa1241831d222843e909229b41d7ff3f0b17d961930",
+      "dhash64": "e1e29feede8b979f"
+    },
+    {
+      "ref_id": "ref_00256_for_678da2f3c00ef67e",
+      "source_id": "for_678da2f3c00ef67e",
+      "relative_path": "datasets/raw/forensic_authentic/for_678da2f3c00ef67e__real_s0_196.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "a07313e378eee9e84a25df1d57ca59c9b55b57b28edf1805e0fb5da8423842a9",
+      "dhash64": "8110912885c1f8c0"
+    },
+    {
+      "ref_id": "ref_00257_for_0552131140a380ec",
+      "source_id": "for_0552131140a380ec",
+      "relative_path": "datasets/raw/forensic_authentic/for_0552131140a380ec__real_s0_197.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "6b4cda0f3a953cfd9a6395cb644237d498f4f692fdf1589af8f68f94c86b69f4",
+      "dhash64": "9c22e80979897490"
+    },
+    {
+      "ref_id": "ref_00258_for_29cf965d4af1cc71",
+      "source_id": "for_29cf965d4af1cc71",
+      "relative_path": "datasets/raw/forensic_authentic/for_29cf965d4af1cc71__real_s0_198.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ed8c4611e5048b1c7d199cccaca669b36cda835adccf218f980ad61c1edd1c77",
+      "dhash64": "f0cce034a16d6f8a"
+    },
+    {
+      "ref_id": "ref_00259_for_b1fe8201eac16148",
+      "source_id": "for_b1fe8201eac16148",
+      "relative_path": "datasets/raw/forensic_authentic/for_b1fe8201eac16148__real_s0_199.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1cdbae49f7c0ca8283e459c0c41d139d3f374fde4c331fe7ca18bbf652f3979b",
+      "dhash64": "c99c05e4c54d1422"
+    },
+    {
+      "ref_id": "ref_00260_for_902575af19171c27",
+      "source_id": "for_902575af19171c27",
+      "relative_path": "datasets/raw/forensic_authentic/for_902575af19171c27__real_s0_200.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e566947337ee20c3191f4afc5078f902797ffd83bf9d5d5fef9f94222dd5afff",
+      "dhash64": "01a054d2843ebc9c"
+    },
+    {
+      "ref_id": "ref_00261_for_a8f2b7938f9938de",
+      "source_id": "for_a8f2b7938f9938de",
+      "relative_path": "datasets/raw/forensic_authentic/for_a8f2b7938f9938de__real_s0_201.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3f6601cda0637903371fc2fc70421164f6a7565094d1a777e00eb48a1b3cd4e6",
+      "dhash64": "b109091932331884"
+    },
+    {
+      "ref_id": "ref_00262_for_443d37d77d7d96ea",
+      "source_id": "for_443d37d77d7d96ea",
+      "relative_path": "datasets/raw/forensic_authentic/for_443d37d77d7d96ea__real_s0_202.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "29657077cd71f649cb2f0d861f10e21c1ca086e10907cc293344e7d3d4fb17b2",
+      "dhash64": "1e1b2bc632522410"
+    },
+    {
+      "ref_id": "ref_00263_for_44c10923a8ec7bc8",
+      "source_id": "for_44c10923a8ec7bc8",
+      "relative_path": "datasets/raw/forensic_authentic/for_44c10923a8ec7bc8__real_s0_203.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f5767ab0e8cb4510c09327664215d5b3978c07027101d8683cdc487394472bbc",
+      "dhash64": "dc989ce1d060a072"
+    },
+    {
+      "ref_id": "ref_00264_for_df047051762b469b",
+      "source_id": "for_df047051762b469b",
+      "relative_path": "datasets/raw/forensic_authentic/for_df047051762b469b__real_s0_204.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9fe73bb4492a8075d5e9cf556ef8eae735049831e4b1e909c35dda253d1d7d65",
+      "dhash64": "e08008e5c520c0c0"
+    },
+    {
+      "ref_id": "ref_00265_for_3889ecd6c34a5a8a",
+      "source_id": "for_3889ecd6c34a5a8a",
+      "relative_path": "datasets/raw/forensic_authentic/for_3889ecd6c34a5a8a__real_s0_205.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "5c8f43d47e1c06d652594b33ad2d34d50727e39f48ae03750a399603152e9a2a",
+      "dhash64": "4380e1f0b0d01024"
+    },
+    {
+      "ref_id": "ref_00266_for_dcd40512869309c3",
+      "source_id": "for_dcd40512869309c3",
+      "relative_path": "datasets/raw/forensic_authentic/for_dcd40512869309c3__real_s0_206.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c74cdc83705842d9e490132af06ae24b30e832754f795e80a02dc7bffc94d720",
+      "dhash64": "666d65e634b81908"
+    },
+    {
+      "ref_id": "ref_00267_for_638e9e29f2e795a2",
+      "source_id": "for_638e9e29f2e795a2",
+      "relative_path": "datasets/raw/forensic_authentic/for_638e9e29f2e795a2__real_s0_207.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d83a1ee25427d4ecf92d016b0077e85f6f376dc31de5aefcc98d028d751b841c",
+      "dhash64": "0e3c4dcc9cac7d37"
+    },
+    {
+      "ref_id": "ref_00268_for_95ca1c10db8af0ef",
+      "source_id": "for_95ca1c10db8af0ef",
+      "relative_path": "datasets/raw/forensic_authentic/for_95ca1c10db8af0ef__real_s0_208.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d48dbaa44fe42777e91e047e49867c8dadf86c770a1c737a1d8bbf28b64ba36f",
+      "dhash64": "0f23b1783c667cbf"
+    },
+    {
+      "ref_id": "ref_00269_for_74355c72ea5740f8",
+      "source_id": "for_74355c72ea5740f8",
+      "relative_path": "datasets/raw/forensic_authentic/for_74355c72ea5740f8__real_s0_209.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f9d66b19179fd72b2f082409ce768d06a471a6ac904d903a4adf3217508fc3a7",
+      "dhash64": "c43c3cb5d5d9f396"
+    },
+    {
+      "ref_id": "ref_00270_for_cddb8324ecfc4cf1",
+      "source_id": "for_cddb8324ecfc4cf1",
+      "relative_path": "datasets/raw/forensic_authentic/for_cddb8324ecfc4cf1__real_s0_210.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f145f57242c809313aab14fbee8ec975e99d707fa0538e7092f3c103255ae669",
+      "dhash64": "13119392c4ac0c0f"
+    },
+    {
+      "ref_id": "ref_00271_for_de214f2b9c4999da",
+      "source_id": "for_de214f2b9c4999da",
+      "relative_path": "datasets/raw/forensic_authentic/for_de214f2b9c4999da__real_s0_211.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f280cd2e6b66060aa85c5f1bc59148aa7ac875e06a2c3949c05cba95c995fc17",
+      "dhash64": "e0f1d1d05180f0f0"
+    },
+    {
+      "ref_id": "ref_00272_for_0efdc8ec182f8aa0",
+      "source_id": "for_0efdc8ec182f8aa0",
+      "relative_path": "datasets/raw/forensic_authentic/for_0efdc8ec182f8aa0__real_s0_212.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3fac3ef5b9f2a7021128b049e8c1587af22cec37035e2452259c22bc2662a2ba",
+      "dhash64": "eac69636745c3973"
+    },
+    {
+      "ref_id": "ref_00273_for_3c48eb580492ddb6",
+      "source_id": "for_3c48eb580492ddb6",
+      "relative_path": "datasets/raw/forensic_authentic/for_3c48eb580492ddb6__real_s0_213.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "00edc8e3e941cd17300130a323d06e463a0265de2bf43a18249ccb9bfd4f5519",
+      "dhash64": "3f1e81c1c1e5254d"
+    },
+    {
+      "ref_id": "ref_00274_for_f89ca896581ae5b0",
+      "source_id": "for_f89ca896581ae5b0",
+      "relative_path": "datasets/raw/forensic_authentic/for_f89ca896581ae5b0__real_s0_214.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1a0668891e59a8f7e155a2564376a267429be831d73c4a1223e0217e826ecb1d",
+      "dhash64": "e2406b4a4e5a42f8"
+    },
+    {
+      "ref_id": "ref_00275_for_eeef322c8a643fee",
+      "source_id": "for_eeef322c8a643fee",
+      "relative_path": "datasets/raw/forensic_authentic/for_eeef322c8a643fee__real_s0_215.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "efbce718e938fdb92f488f686a565de55eb0fd1e7ab498f2b04898e14ae19e5d",
+      "dhash64": "b0b8a2a2a2a2c6e2"
+    },
+    {
+      "ref_id": "ref_00276_for_87a759c8999873a9",
+      "source_id": "for_87a759c8999873a9",
+      "relative_path": "datasets/raw/forensic_authentic/for_87a759c8999873a9__real_s0_216.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "171a06ab2e31a7a6f5ae8b4c77e27259bbea2e0d62fa9544beb46710a3e129a0",
+      "dhash64": "00b3210199a2ccc8"
+    },
+    {
+      "ref_id": "ref_00277_for_8f6529bdcd5ad9d9",
+      "source_id": "for_8f6529bdcd5ad9d9",
+      "relative_path": "datasets/raw/forensic_authentic/for_8f6529bdcd5ad9d9__real_s0_217.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9cdbc678de2df3bc20c8cb1638e19da9da4d0b7a69fcaefdd387f978c3755039",
+      "dhash64": "04040e0743535343"
+    },
+    {
+      "ref_id": "ref_00278_for_ab8e75dbc8486e27",
+      "source_id": "for_ab8e75dbc8486e27",
+      "relative_path": "datasets/raw/forensic_authentic/for_ab8e75dbc8486e27__real_s0_218.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f127f410578e4ed6006d505b81129822ff54dace17bfcf1f3810d9885a2559c2",
+      "dhash64": "88f0a020e17163e4"
+    },
+    {
+      "ref_id": "ref_00279_for_83392c96a9d0da95",
+      "source_id": "for_83392c96a9d0da95",
+      "relative_path": "datasets/raw/forensic_authentic/for_83392c96a9d0da95__real_s0_219.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "fd733380b8cbe0d597921b0b664d45d1857890947bf1f9cd27f303b1cc454412",
+      "dhash64": "8c9a70f0c2845ff5"
+    },
+    {
+      "ref_id": "ref_00280_for_649208300739fd56",
+      "source_id": "for_649208300739fd56",
+      "relative_path": "datasets/raw/forensic_authentic/for_649208300739fd56__real_s0_220.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "962737d054c96a973f21c10b056575c5f0a9c84d85839c47b5afbe10479923fe",
+      "dhash64": "f0f0c070c0c0d090"
+    },
+    {
+      "ref_id": "ref_00281_for_d3bc9b4cd2ca86dc",
+      "source_id": "for_d3bc9b4cd2ca86dc",
+      "relative_path": "datasets/raw/forensic_authentic/for_d3bc9b4cd2ca86dc__real_s0_221.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3e21ca5eaf1def4743d4a4e155aab62c81b01c58c38e276911d487373012f5fc",
+      "dhash64": "c2978fafdbd95bd2"
+    },
+    {
+      "ref_id": "ref_00282_for_6ca2da4297bed388",
+      "source_id": "for_6ca2da4297bed388",
+      "relative_path": "datasets/raw/forensic_authentic/for_6ca2da4297bed388__real_s0_222.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "c776143d5dce13964252152523039d2082354887751e6692d23ad744deb6174d",
+      "dhash64": "0585bbd3687a8a58"
+    },
+    {
+      "ref_id": "ref_00283_for_31fddd4a07a1a68e",
+      "source_id": "for_31fddd4a07a1a68e",
+      "relative_path": "datasets/raw/forensic_authentic/for_31fddd4a07a1a68e__real_s0_223.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9a2c790db76fb2aa6df060d52d27e0d8f144bd58ef5a78a3b442485a0213a107",
+      "dhash64": "b6cf1bdb07078f0f"
+    },
+    {
+      "ref_id": "ref_00284_for_cb32f61dde21ffbd",
+      "source_id": "for_cb32f61dde21ffbd",
+      "relative_path": "datasets/raw/forensic_authentic/for_cb32f61dde21ffbd__real_s0_224.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "95c9f1d66816e45ce75f1d19fe00f093a86229368f16f650974d89c3dd88fcc1",
+      "dhash64": "e0e0e0e1c0ddd4d4"
+    },
+    {
+      "ref_id": "ref_00285_for_f44ed73c1b387833",
+      "source_id": "for_f44ed73c1b387833",
+      "relative_path": "datasets/raw/forensic_authentic/for_f44ed73c1b387833__real_s0_225.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "5fc8bc8915b69489504ec60a2955f745f9b01db9d1b90dfc1882da60e0dbdf6d",
+      "dhash64": "391142a220d0e0e0"
+    },
+    {
+      "ref_id": "ref_00286_for_5db42c4ca71df6ee",
+      "source_id": "for_5db42c4ca71df6ee",
+      "relative_path": "datasets/raw/forensic_authentic/for_5db42c4ca71df6ee__real_s0_226.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e5ae34a9b76cd5b37e48076ed7438a73666db8f9678e8a9602c83457addd21de",
+      "dhash64": "9c33f2d0d0d49633"
+    },
+    {
+      "ref_id": "ref_00287_for_67fbf3d0c0bf54ef",
+      "source_id": "for_67fbf3d0c0bf54ef",
+      "relative_path": "datasets/raw/forensic_authentic/for_67fbf3d0c0bf54ef__real_s0_227.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "878923f549fa0ff3d3c58542fb305372b3e0e8088c2bdc537bb86086e0269604",
+      "dhash64": "9cb6b14a4f9c6d37"
+    },
+    {
+      "ref_id": "ref_00288_for_ee6682dac7fb80d6",
+      "source_id": "for_ee6682dac7fb80d6",
+      "relative_path": "datasets/raw/forensic_authentic/for_ee6682dac7fb80d6__real_s0_228.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "e6f75781c6b793be8bbd0f65efeecf75e188d401354e0f0b3c507f8cbbf17513",
+      "dhash64": "ff7f7fdfdbd77e3e"
+    },
+    {
+      "ref_id": "ref_00289_for_4378aa03f3a387b3",
+      "source_id": "for_4378aa03f3a387b3",
+      "relative_path": "datasets/raw/forensic_authentic/for_4378aa03f3a387b3__real_s0_229.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "9b3f59e0e6832d198b561bf1837d56c6839c7b2fbd18f908f9bf07493bd188ae",
+      "dhash64": "ccdee8b47c79cddb"
+    },
+    {
+      "ref_id": "ref_00290_for_e474ec22de51e1d6",
+      "source_id": "for_e474ec22de51e1d6",
+      "relative_path": "datasets/raw/forensic_authentic/for_e474ec22de51e1d6__real_s0_230.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f024465d33155eac52b3ebe1bb31ff5cb5bc34a4a681423556237e6a3b07771a",
+      "dhash64": "ce4d8e8ec9ac934d"
+    },
+    {
+      "ref_id": "ref_00291_for_7c65eac76c502dcd",
+      "source_id": "for_7c65eac76c502dcd",
+      "relative_path": "datasets/raw/forensic_authentic/for_7c65eac76c502dcd__real_s0_231.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "f021fe5c5ac0ff178658acc5e83b9791290c96cb46a2167b98a27b803d402cc6",
+      "dhash64": "55b594d56bab2e46"
+    },
+    {
+      "ref_id": "ref_00292_for_06bbd3856e22e589",
+      "source_id": "for_06bbd3856e22e589",
+      "relative_path": "datasets/raw/forensic_authentic/for_06bbd3856e22e589__real_s0_232.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "3083a113242fb957fbb2abddf032889a3ad91acb90dea86ed96987bad3da30dd",
+      "dhash64": "8e8f8029c9c9d9b9"
+    },
+    {
+      "ref_id": "ref_00293_for_f263376ae87fe22e",
+      "source_id": "for_f263376ae87fe22e",
+      "relative_path": "datasets/raw/forensic_authentic/for_f263376ae87fe22e__real_s0_233.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "21a031fe3134d19ca2c97a5737218a9a9d22df81801ee3f6d44f42d3cbb63247",
+      "dhash64": "dccee77367bd91f2"
+    },
+    {
+      "ref_id": "ref_00294_for_d89c8fb011730a26",
+      "source_id": "for_d89c8fb011730a26",
+      "relative_path": "datasets/raw/forensic_authentic/for_d89c8fb011730a26__real_s0_234.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "b2548b1ac0461ff86e6ace78cd1ca5631ab5a78a070fa8787a576fa959b1b236",
+      "dhash64": "e0e8e9683ad59112"
+    },
+    {
+      "ref_id": "ref_00295_for_f4277031cc12d85c",
+      "source_id": "for_f4277031cc12d85c",
+      "relative_path": "datasets/raw/forensic_authentic/for_f4277031cc12d85c__real_s0_235.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "ecbc993056b7db59c41d13cfdd68e1c1ae333adca4adb89180604aab21f1bc10",
+      "dhash64": "697b3dd7d36d5993"
+    },
+    {
+      "ref_id": "ref_00296_for_46141d548c73c57a",
+      "source_id": "for_46141d548c73c57a",
+      "relative_path": "datasets/raw/forensic_authentic/for_46141d548c73c57a__real_s0_236.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "eecdb6c98282738fd437b3e0475cae5f2ddf31d6f2879564207f11158c5ff7e6",
+      "dhash64": "8e0c78e2c2c89567"
+    },
+    {
+      "ref_id": "ref_00297_for_cb1590dfbdf775c2",
+      "source_id": "for_cb1590dfbdf775c2",
+      "relative_path": "datasets/raw/forensic_authentic/for_cb1590dfbdf775c2__real_s0_237.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "65d417ce0878ffde5320b91fef554dc54b3963a9b113bddffd1a03745f20cceb",
+      "dhash64": "d49296cccdcfee8e"
+    },
+    {
+      "ref_id": "ref_00298_for_329530d40685b4b5",
+      "source_id": "for_329530d40685b4b5",
+      "relative_path": "datasets/raw/forensic_authentic/for_329530d40685b4b5__real_s0_238.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "d699126c8df224ce7a9658ce3a8b6dea0925871999fbc366b1a70a155435a4f2",
+      "dhash64": "2e3e8e961e8e8cc4"
+    },
+    {
+      "ref_id": "ref_00299_for_7678a1196f1f2046",
+      "source_id": "for_7678a1196f1f2046",
+      "relative_path": "datasets/raw/forensic_authentic/for_7678a1196f1f2046__real_s0_239.png",
+      "source_name": "HF:TamperedCombinedReal/IMD2020",
+      "license_notes": "CC-BY-SA-4.0 (KhangTruong/Tampered-Images-Combined-Dataset-Real)",
+      "sha256": "1732622eb26278fc709deb634b3e00a3ea7c24da5db13f3a83b68aa01702e540",
+      "dhash64": "e3f0ece0a0e0e060"
+    }
+  ]
+}

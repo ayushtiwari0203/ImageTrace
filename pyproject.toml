@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imagetrace"
+version = "0.1.0"
+description = "ImageTrace AI: reproducible image restoration, manipulation forensics, tampering localization, local source retrieval and metadata analysis."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=2.0,<2.1",
+    "pillow>=11.0,<12.0",
+    "opencv-python-headless>=4.10,<4.12",
+    "pyyaml>=6.0,<7.0",
+    "pydantic>=2.10,<3.0",
+    "scikit-learn>=1.6,<2.0",
+    "torch>=2.8,<2.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<9.0",
+]
+api = [
+    "fastapi>=0.115,<1.0",
+    "uvicorn>=0.34,<1.0",
+    "python-multipart>=0.0.18",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+testpaths = ["tests"]
+addopts = "-q"

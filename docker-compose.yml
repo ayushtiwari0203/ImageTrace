@@ -1,0 +1,14 @@
+# Docker Compose scaffold for ImageTrace AI (activated in Phase 6 after backend & frontend implementation)
+# Kept minimal until backend/app/main.py and frontend/ are implemented.
+services:
+  backend:
+    image: python:3.9-slim
+    working_dir: /app
+    command: ["echo", "Backend service will be configured in Phase 6."]
+    profiles: ["phase6"]
+
+  frontend:
+    image: node:24-alpine
+    working_dir: /app/frontend
+    command: ["echo", "Frontend service will be configured in Phase 6."]
+    profiles: ["phase6"]

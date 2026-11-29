@@ -1,0 +1,81 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datasets, user uploads & derived media (never commit raw/restricted data)
+datasets/downloads/
+datasets/raw/
+datasets/derived/
+datasets/processed/
+datasets/external/
+uploads/
+derived/
+storage/
+artifacts/*
+!artifacts/README.md
+!artifacts/.gitkeep
+experiments/*
+!experiments/README.md
+!experiments/.gitkeep
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+*.bmp
+
+# Model checkpoints & vector binaries (keep registry metadata tracked)
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.faiss
+*.index
+mlruns/
+mlartifacts/
+
+# Local databases, logs & generated PDF reports
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+reports/*.pdf
+!reports/.gitkeep
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

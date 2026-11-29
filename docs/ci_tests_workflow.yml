@@ -1,0 +1,42 @@
+name: ImageTrace AI CI (CPU + Frontend)
+
+on:
+  push:
+    branches: ["main", "feature/*"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pillow opencv-python-headless PyYAML pydantic scikit-learn scipy scikit-image piexif fastapi uvicorn python-multipart httpx reportlab faiss-cpu pytest
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -e . --no-deps
+      - name: Run Python unit & API integration tests
+        run: pytest tests -v
+
+  frontend-checks:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install and build frontend
+        run: |
+          npm ci
+          npm run build
+          npm test

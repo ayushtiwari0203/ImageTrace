@@ -1,0 +1,32 @@
+{
+  "total_records": 1914,
+  "label_counts": {
+    "authentic": 1000,
+    "manipulated": 914,
+    "with_nonzero_mask": 914
+  },
+  "splits": {
+    "train": {
+      "records": 1340,
+      "unique_sources": 1340
+    },
+    "val": {
+      "records": 287,
+      "unique_sources": 287
+    },
+    "test": {
+      "records": 287,
+      "unique_sources": 287
+    }
+  },
+  "audit_authentic": {
+    "valid_count": 1000,
+    "rejected_count": 0,
+    "exact_duplicates": 0
+  },
+  "audit_tampered": {
+    "valid_count": 914,
+    "rejected_count": 0,
+    "exact_duplicates": 0
+  }
+}

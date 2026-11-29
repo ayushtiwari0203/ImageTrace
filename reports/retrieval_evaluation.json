@@ -1,0 +1,34 @@
+{
+  "model": {
+    "model_id": "retrieval_openclip_faiss",
+    "model_name": "OpenCLIP + FAISS Reference Index",
+    "task": "retrieval",
+    "architecture": "OpenCLIP ViT-B-32 + FAISS IndexFlatIP",
+    "version": "1.0.0",
+    "dataset_version": "DIV2K_60_plus_ForensicAuth_240",
+    "training_config": {
+      "model_name": "ViT-B-32",
+      "pretrained": "laion2b_s34b_b79k",
+      "index_size": 300
+    },
+    "checkpoint_path": "models/embeddings/reference.faiss",
+    "checkpoint_sha256": "c398372bf7758e2497abb31f3767517ead7a5257ac1e91d2d9596e44502bcd64",
+    "evaluation_metrics": {
+      "num_queries": 40,
+      "index_size": 300,
+      "top1_accuracy": 1.0,
+      "top5_accuracy": 1.0,
+      "mrr": 1.0
+    },
+    "trained_at_utc": "2026-11-29T13:44:45.288029+00:00",
+    "status": "ready",
+    "notes": "Local permission-cleared visual similarity index."
+  },
+  "metrics": {
+    "num_queries": 40,
+    "index_size": 300,
+    "top1_accuracy": 1.0,
+    "top5_accuracy": 1.0,
+    "mrr": 1.0
+  }
+}

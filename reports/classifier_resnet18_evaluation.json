@@ -1,0 +1,73 @@
+{
+  "model": {
+    "model_id": "classifier_resnet18",
+    "model_name": "Manipulation Classifier (resnet18)",
+    "task": "classification",
+    "architecture": "resnet18 (Binary Authentic vs Manipulated)",
+    "version": "1.0.0",
+    "dataset_version": "forensic_combined_v1",
+    "training_config": {
+      "epochs": 10,
+      "freeze_epochs": 2,
+      "batch_size": 16,
+      "learning_rate": 0.0002,
+      "seed": 42,
+      "amp": true,
+      "backbone": "resnet18",
+      "dropout": 0.3,
+      "num_classes": 2,
+      "input_size": 224
+    },
+    "checkpoint_path": "models/classification/resnet18_forensic_v1.0.0.pt",
+    "checkpoint_sha256": "5fa5ca75b3ad677a85f7a6f4bf3f1013740f2021caadc2cbc31a9cfb370c7bb2",
+    "evaluation_metrics": {
+      "num_samples": 287,
+      "accuracy": 0.8362,
+      "precision": 0.8239,
+      "recall": 0.8417,
+      "f1": 0.8327,
+      "roc_auc": 0.9107,
+      "confusion_matrix": [
+        [
+          123,
+          25
+        ],
+        [
+          22,
+          117
+        ]
+      ],
+      "labels": [
+        "authentic",
+        "manipulated"
+      ]
+    },
+    "trained_at_utc": "2026-11-29T13:34:05.320081+00:00",
+    "status": "ready",
+    "notes": "Trained with class-weighted sampling on source-split authentic/tampered datasets."
+  },
+  "test_metrics": {
+    "num_samples": 287,
+    "accuracy": 0.8362,
+    "precision": 0.8239,
+    "recall": 0.8417,
+    "f1": 0.8327,
+    "roc_auc": 0.9107,
+    "confusion_matrix": [
+      [
+        123,
+        25
+      ],
+      [
+        22,
+        117
+      ]
+    ],
+    "labels": [
+      "authentic",
+      "manipulated"
+    ]
+  },
+  "duration_sec": 426.8,
+  "best_val_f1": 0.8231
+}

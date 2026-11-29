@@ -1,0 +1,143 @@
+{
+  "dataset_name": "forensic_tampered",
+  "audited_at_utc": "2026-11-29T13:16:04.317834+00:00",
+  "total_files_scanned": 914,
+  "valid_count": 914,
+  "rejected_count": 0,
+  "exact_duplicate_groups": [],
+  "near_duplicate_groups": [
+    {
+      "hash_type": "dhash64",
+      "digest": "2e93ca74f472c9d1",
+      "files": [
+        "for_825ae31e7a9af6ab__casia2_s1_418.png",
+        "for_ac4ba0c7d64b014f__casia2_s1_284.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "323636b6b23abab2",
+      "files": [
+        "for_2add084210b52988__casia2_s0_336.png",
+        "for_e34c8415580f0369__casia2_s0_347.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "3414142460e0c0c0",
+      "files": [
+        "for_272670af5171e73f__casia2_s1_203.png",
+        "for_f275991235549683__casia2_s1_190.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "4a4ac14175e52161",
+      "files": [
+        "for_1d62d138cc7a9303__casia2_s0_8.png",
+        "for_56c46b8ad7990b19__casia2_s1_13.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "8e8f97131b131717",
+      "files": [
+        "for_6da400dcaf79faa0__casia2_s1_56.png",
+        "for_800814b35fa25d9f__casia2_s1_20.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "a18951cacec5d530",
+      "files": [
+        "for_4b27f2b991d8ade3__casia2_s0_107.png",
+        "for_69fb1af4943f2a7e__casia2_s1_483.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "a1b1d18821a92514",
+      "files": [
+        "for_20d50bcb2a1f6cdb__casia2_s1_499.png",
+        "for_45f8cd0a27be6cbd__casia2_s0_5.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "a99ab83a9c88a8f0",
+      "files": [
+        "for_b886514552f0e597__casia2_s1_34.png",
+        "for_defae33b787ffc15__casia2_s1_225.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "b818b4520a5c944f",
+      "files": [
+        "for_61a864daae509a1a__casia2_s0_31.png",
+        "for_f5945aafcc54d18b__casia2_s0_172.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "c024e65ce0c21294",
+      "files": [
+        "for_14bcd7aee379254b__casia2_s0_100.png",
+        "for_1602c4b6aa51ac52__casia2_s1_478.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "ccd8eccccceeeee8",
+      "files": [
+        "for_3e3d273cf8e2740e__casia2_s1_506.png",
+        "for_64ec9557ebce8f77__casia2_s0_210.png",
+        "for_8bcd5e994362970a__casia2_s0_166.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "d09684e4e8e8f8d9",
+      "files": [
+        "for_5b4768268cc4cf6a__casia2_s1_202.png",
+        "for_7eed7f31915fd251__casia2_s1_463.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "d2a7abfb8be7b7a6",
+      "files": [
+        "for_3ce71e9ec78bf236__casia2_s1_28.png",
+        "for_c2de7582772f1433__casia2_s0_262.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "d8d09282a2baf2a5",
+      "files": [
+        "for_15b621a0ea2e6681__casia2_s0_353.png",
+        "for_659f663050a6e0f2__casia2_s1_339.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "e0e8e8ebea68eacc",
+      "files": [
+        "for_1ce64f8eda388197__casia2_s1_334.png",
+        "for_4f45cd82760622ea__casia2_s1_134.png"
+      ]
+    },
+    {
+      "hash_type": "dhash64",
+      "digest": "e1105265cd90d0d1",
+      "files": [
+        "for_12436b1f3f297652__casia2_s1_353.png",
+        "for_d2f5a7cbf19e9264__casia2_s1_33.png"
+      ]
+    }
+  ],
+  "rejected_files": [],
+  "format_breakdown": {
+    "PNG": 914
+  }
+}

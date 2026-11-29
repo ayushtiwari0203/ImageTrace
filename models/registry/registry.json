@@ -1,0 +1,146 @@
+{
+  "updated_at_utc": "2026-11-29T16:40:01.573171+00:00",
+  "models": [
+    {
+      "model_id": "classifier_resnet18",
+      "model_name": "Manipulation Classifier (resnet18)",
+      "task": "classification",
+      "architecture": "resnet18 (Binary Authentic vs Manipulated)",
+      "version": "1.0.0",
+      "dataset_version": "forensic_combined_v1",
+      "training_config": {
+        "epochs": 10,
+        "freeze_epochs": 2,
+        "batch_size": 16,
+        "learning_rate": 0.0002,
+        "seed": 42,
+        "amp": true,
+        "backbone": "resnet18",
+        "dropout": 0.3,
+        "num_classes": 2,
+        "input_size": 224
+      },
+      "checkpoint_path": "models/classification/resnet18_forensic_v1.0.0.pt",
+      "checkpoint_sha256": "5fa5ca75b3ad677a85f7a6f4bf3f1013740f2021caadc2cbc31a9cfb370c7bb2",
+      "evaluation_metrics": {
+        "num_samples": 287,
+        "accuracy": 0.8362,
+        "precision": 0.8239,
+        "recall": 0.8417,
+        "f1": 0.8327,
+        "roc_auc": 0.9107,
+        "confusion_matrix": [
+          [
+            123,
+            25
+          ],
+          [
+            22,
+            117
+          ]
+        ],
+        "labels": [
+          "authentic",
+          "manipulated"
+        ]
+      },
+      "trained_at_utc": "2026-11-29T13:34:05.320081+00:00",
+      "status": "ready",
+      "notes": "Trained with class-weighted sampling on source-split authentic/tampered datasets."
+    },
+    {
+      "model_id": "localization_unet",
+      "model_name": "Tampering Localization U-Net",
+      "task": "localization",
+      "architecture": "ResNet18UNet (Pretrained Encoder + U-Net Decoder)",
+      "version": "1.1.0",
+      "dataset_version": "forensic_combined_masks_v1",
+      "training_config": {
+        "epochs": 15,
+        "batch_size": 8,
+        "learning_rate": 0.0003,
+        "seed": 42,
+        "amp": true,
+        "architecture": "resnet18_unet",
+        "in_channels": 3,
+        "out_channels": 1,
+        "base_channels": 32,
+        "input_size": 256
+      },
+      "checkpoint_path": "models/localization/resnet18_unet_v1.1.0.pt",
+      "checkpoint_sha256": "74ead5675dc96acf551e4685dc8fbc94f0fc480966898cf57bb54686f8aa7c5c",
+      "evaluation_metrics": {
+        "num_samples": 139,
+        "iou": 0.1926,
+        "dice": 0.257,
+        "pixel_precision": 0.2594,
+        "pixel_recall": 0.4354
+      },
+      "trained_at_utc": "2026-11-29T16:40:01.470579+00:00",
+      "status": "ready",
+      "notes": "Trained exclusively on samples with verified aligned pixel-level tampering masks."
+    },
+    {
+      "model_id": "restoration_srcnn_2x",
+      "model_name": "2x Residual Super-Resolution CNN",
+      "task": "restoration",
+      "architecture": "ResidualSRNet (2x PixelShuffle + Bicubic Residual)",
+      "version": "1.0.0",
+      "dataset_version": "DIV2K_HR_subset_60",
+      "training_config": {
+        "epochs": 20,
+        "batch_size": 8,
+        "hr_patch_size": 128,
+        "patches_per_image": 24,
+        "learning_rate": 0.0002,
+        "seed": 42,
+        "amp": true,
+        "in_channels": 3,
+        "base_channels": 48,
+        "num_residual_blocks": 8,
+        "scale_factor": 2
+      },
+      "checkpoint_path": "models/restoration/residual_sr_2x_v1.0.0.pt",
+      "checkpoint_sha256": "83f8bc66a30ca6c1d3ca089f9308d5146e498cd1207dd7bd257bc44da83808cc",
+      "evaluation_metrics": {
+        "num_images": 9,
+        "bicubic_psnr": 28.5546,
+        "bicubic_ssim": 0.8861,
+        "cnn_psnr": 28.978,
+        "cnn_ssim": 0.8921,
+        "bicubic_lpips": 0.207,
+        "cnn_lpips": 0.1584,
+        "psnr_gain_over_bicubic": 0.4234,
+        "ssim_gain_over_bicubic": 0.006
+      },
+      "trained_at_utc": "2026-11-29T13:26:15.179220+00:00",
+      "status": "ready",
+      "notes": "Trained on DIV2K HR source-split train/val; evaluated on held-out test split."
+    },
+    {
+      "model_id": "retrieval_openclip_faiss",
+      "model_name": "OpenCLIP + FAISS Reference Index",
+      "task": "retrieval",
+      "architecture": "OpenCLIP ViT-B-32 + FAISS IndexFlatIP",
+      "version": "1.0.0",
+      "dataset_version": "DIV2K_60_plus_ForensicAuth_240",
+      "training_config": {
+        "model_name": "ViT-B-32",
+        "pretrained": "laion2b_s34b_b79k",
+        "index_size": 300
+      },
+      "checkpoint_path": "models/embeddings/reference.faiss",
+      "checkpoint_sha256": "c398372bf7758e2497abb31f3767517ead7a5257ac1e91d2d9596e44502bcd64",
+      "evaluation_metrics": {
+        "num_queries": 40,
+        "index_size": 300,
+        "top1_accuracy": 1.0,
+        "top5_accuracy": 1.0,
+        "mrr": 1.0
+      },
+      "trained_at_utc": "2026-11-29T13:44:45.288029+00:00",
+      "status": "ready",
+      "notes": "Local permission-cleared visual similarity index."
+    }
+  ]
+}
